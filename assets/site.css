@@ -146,12 +146,11 @@ main.home{max-width:72rem;padding:0;color:var(--e-fg)}
 
 /* ——— Pages d'invitation /t/ et de parrainage /a/ (Entre amis : salon et saisie du code) ——— */
 main.link{max-width:30rem;padding-top:36px;color:var(--e-fg)}
-main.link h1{margin:6px 0 0}
+main.link h1{margin:0}
 main.link p{color:var(--e-fg-2)}
 .code{margin:28px 0 12px;min-height:72px;padding:12px 8px;white-space:nowrap;border-radius:3px;box-shadow:inset 0 0 0 1px var(--e-hi);color:var(--e-fg);display:flex;align-items:center;justify-content:center;font-size:clamp(24px,9vw,40px);font-weight:600;line-height:1.1;letter-spacing:.04em;font-variant-numeric:tabular-nums;text-align:center;-webkit-user-select:all;user-select:all}
 main.link .pill{width:100%;min-height:48px;font-size:16px}
 main.link .badge{margin:24px 0 16px}
-main.link small{display:block;margin-top:24px;font-size:13px;line-height:18px;color:var(--e-fg-2)}
 [hidden]{display:none!important}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
