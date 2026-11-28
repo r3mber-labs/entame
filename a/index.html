@@ -38,13 +38,14 @@
 <footer class="site-foot"><nav aria-label="Informations"><a href="../confidentialite.html">Confidentialité</a><a href="../mentions-legales.html">Mentions légales</a><a href="../support.html">Assistance</a></nav></footer>
 <script>
 (function(){
-  var brut=(location.hash||'').slice(1), m=/^([0-9A-HJKMNP-TV-Z]{10})$/i.exec(brut), bloc=document.getElementById('bloc'), vide=document.getElementById('vide');
+  // Code ami : 8 caractères (sans 0 O 1 I L), ou ancien code de 10 (sans I L O U), affiché en deux groupes (ABCD-EFGH, ABCDE-FGHJK).
+  var brut=(location.hash||'').slice(1), m=/^([0-9A-HJKMNP-TV-Z]{10}|[A-HJKMNP-Z2-9]{8})$/i.exec(brut), bloc=document.getElementById('bloc'), vide=document.getElementById('vide');
   if(!m){vide.hidden=false;return;}
-  var code=m[1].toUpperCase().slice(0,5)+'-'+m[1].toUpperCase().slice(5);
+  var c=m[1].toUpperCase(), code=c.slice(0,c.length/2)+'-'+c.slice(c.length/2);
   document.getElementById('code').textContent=code; bloc.hidden=false;
   document.getElementById('copier').addEventListener('click',function(){
     var b=this;
-    (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(m[1]):Promise.reject()).then(function(){b.textContent='Code copié';},function(){b.textContent='Sélectionnez le code pour le copier';});
+    (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(c):Promise.reject()).then(function(){b.textContent='Code copié';},function(){b.textContent='Sélectionnez le code pour le copier';});
   });
 })();
 </script>
