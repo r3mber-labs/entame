@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>ENTAME — ajouter un ami</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4ede1;--ink:#1d1a22;--muted:#5d5866;--plum:#4a2a55;--line:#d9cfc0}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0f13;--ink:#f3f1ea;--muted:#a8a4b0;--plum:#d6b3e0;--line:#2c2e36}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:30rem;margin:0 auto;padding:2.5rem 1.25rem 3rem;text-align:center}
+h1{margin:0 0 .75rem;font-size:1.6rem;line-height:1.2;color:var(--plum)}
+p{margin:0 0 1rem}
+.code{font:700 2rem ui-monospace,Menlo,monospace;letter-spacing:.08em;margin:1.25rem 0;padding:.9rem;border:1px solid var(--line);border-radius:14px;word-break:break-all}
+a.btn,button{display:block;width:100%;min-height:52px;margin:.6rem 0;padding:.8rem;border:0;border-radius:14px;font:600 1.05rem system-ui,sans-serif;text-decoration:none;cursor:pointer}
+a.btn{background:var(--plum);color:var(--bg);line-height:1.6}
+button{background:transparent;color:var(--plum);border:1px solid var(--plum)}
+small{display:block;margin-top:1.5rem;color:var(--muted);font-size:.9rem}
+a{color:var(--plum)}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+  <h1>Ajouter un ami sur ENTAME</h1>
+  <p id="intro">Un joueur vous propose de le retrouver sur ENTAME, le Tarot français sur iPhone.</p>
+  <div id="bloc" hidden>
+    <div class="code" id="code" aria-live="polite"></div>
+    <button type="button" id="copier">Copier le code</button>
+  </div>
+  <p id="vide" hidden>Ce lien est incomplet. Demandez à votre ami de vous renvoyer son lien.</p>
+  <a class="btn" href="https://apps.apple.com/fr/app/id6837186193" rel="noopener noreferrer">Télécharger ENTAME sur l'App Store</a>
+  <p>Application déjà installée ? Ouvrez ce lien depuis Messages ou Notes, ou saisissez le code dans ENTAME : Profil › Mes amis › Ajouter.</p>
+  <small>ENTAME : Jeu de Tarot, édité par R3mber Labs. Cette page ne dépose aucun traceur et ne transmet pas le code affiché. <a href="/confidentialite.html">Confidentialité</a> · <a href="/">Assistance</a></small>
+</main>
+<script>
+(function(){
+  var brut=(location.hash||'').slice(1), m=/^([0-9A-HJKMNP-TV-Z]{10})$/i.exec(brut), bloc=document.getElementById('bloc'), vide=document.getElementById('vide');
+  if(!m){vide.hidden=false;return;}
+  var code=m[1].toUpperCase().slice(0,5)+'-'+m[1].toUpperCase().slice(5);
+  document.getElementById('code').textContent=code; bloc.hidden=false;
+  document.getElementById('copier').addEventListener('click',function(){
+    var b=this;
+    (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(m[1]):Promise.reject()).then(function(){b.textContent='Code copié';},function(){b.textContent='Sélectionnez le code pour le copier';});
+  });
+})();
+</script>
+</body>
+</html>
