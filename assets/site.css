@@ -1,0 +1,154 @@
+/* ENTAME — habillage commun du site tarot.r3mberlabs.com.
+   Tout vient de l'app (dépôt applicatif, work/*.css, assets/) : provenance ligne à ligne dans IDENTITE-SOURCES.md (non publié).
+   Rôles `--e-*` = shell.css (Accueil E, ACCUEIL-THEME-AMIS-01) : Sombre par défaut, Clair si le système le demande. */
+
+@font-face{font-family:'Outfit';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/Outfit-Variable-latin.woff2) format('woff2')}
+
+:root{
+  color-scheme:dark;
+  --e-bg:#090A0D;--e-fg:#F8EAD7;--e-fg-2:#C2AFB9;--e-accent:#FF6047;--e-accent-2:#DAB2D3;--e-band:#492646;--e-on-band:#FFF3E1;
+  --e-sep:#F8EAD7;--e-focus:#F8EAD7;--e-state:#DAB2D3;--e-surface:#15161B;--e-edge:#76687A;--e-hi:#D8BA78;--e-danger:#FF8A78;
+  --gutter:24px;
+}
+@media (prefers-color-scheme:light){
+  :root{
+    color-scheme:light;
+    --e-bg:#F2E5D1;--e-fg:#271A24;--e-fg-2:#6D5361;--e-accent:#E5402A;--e-accent-2:#703C7D;--e-band:#3C203B;--e-on-band:#FFF3E1;
+    --e-sep:#271A24;--e-focus:#271A24;--e-state:#703C7D;--e-surface:#EADAC2;--e-edge:#8A6F7C;--e-hi:#765600;--e-danger:#9C3021;
+  }
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--e-bg);color:var(--e-fg);font-family:'Outfit','Avenir Next',Avenir,sans-serif;font-size:15px;line-height:22px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}
+img,svg{display:block;max-width:100%}
+:is(a,button,[tabindex]):focus{outline:none}
+:is(a,button,[tabindex]):focus-visible{outline:2px solid var(--e-focus);outline-offset:3px;border-radius:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+
+/* ——— En-tête commun : mot-symbole ENTAME / TAROT (131 px, WORDMARK-02 V1) à gauche, commande « Défis » (contour) à droite ——— */
+.site-head{max-width:72rem;margin:0 auto;padding:16px var(--gutter) 0;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wm{display:block;line-height:0;padding:6px 0;margin:-6px 0}
+.wm svg{width:131px;height:auto;aspect-ratio:267/85.83}
+.wm svg>g{stroke:var(--e-fg)}
+.wm svg>path:first-of-type{fill:var(--e-accent)}
+.wm svg>path:last-of-type{stroke:var(--e-accent-2)}
+.site-nav{display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap}
+.site-nav a{min-height:44px;display:inline-flex;align-items:center;padding:0 8px;font-size:16px;font-weight:500;text-decoration:none;color:var(--e-fg)}
+.site-nav a[aria-current=page]{color:var(--e-accent-2)}
+.pill{flex:none;min-width:75px;min-height:44px;padding:0 16px;border:1px solid var(--e-state);border-radius:18px;background:none;color:var(--e-state);display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:inherit;font-size:14px;font-weight:500;line-height:1;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.site-nav a.pill{padding:0 16px;color:var(--e-state);font-size:14px;margin-left:4px}
+.pill:active{opacity:.7}
+@media (max-width:519px){
+  .site-nav{width:calc(100% + 16px);justify-content:space-between;margin:4px -8px 0}
+}
+
+/* ——— Pied commun ——— */
+.site-foot{max-width:72rem;margin:48px auto 0;padding:24px var(--gutter) calc(32px + env(safe-area-inset-bottom));border-top:1px solid color-mix(in srgb,var(--e-fg-2) 20%,transparent);color:var(--e-fg-2);font-size:13px;line-height:18px}
+.site-foot nav{display:flex;flex-wrap:wrap;gap:0 16px;margin:0 0 8px}
+.site-foot nav a{min-height:44px;display:inline-flex;align-items:center;font-size:15px;font-weight:500;color:var(--e-fg);text-decoration:none}
+.site-foot p{margin:0 0 6px}
+.site-foot a{color:inherit}
+
+/* ——— Pages de texte (textes juridiques générés, page Support) : lecture des textes légaux de l'app (settings.css .st-legal) ——— */
+main{max-width:46rem;margin:0 auto;padding:8px var(--gutter) 0;color:var(--e-fg-2);font-size:15px;line-height:22px}
+main>nav{display:flex;flex-wrap:wrap;gap:0 16px;margin:8px 0 0;padding:0 0 8px;border-bottom:1px solid color-mix(in srgb,var(--e-fg-2) 20%,transparent)}
+main>nav a{min-height:44px;display:inline-flex;align-items:center;font-weight:500;color:var(--e-fg);text-decoration:none}
+main>nav a[aria-current=page]{color:var(--e-accent-2)}
+main h1{margin:24px 0 0;font-size:34px;font-weight:600;line-height:1.1;letter-spacing:-1px;color:var(--e-fg);overflow-wrap:break-word}
+main .maj{margin:10px 0 0;font-size:13px;color:var(--e-fg-2)}
+main h2,main h3,main h4{margin:28px 0 8px;font-size:16px;font-weight:600;line-height:22px;color:var(--e-fg)}
+main p,main ul,main ol{margin:0 0 12px}
+main ul,main ol{padding-left:20px}
+main strong{color:var(--e-fg);font-weight:600}
+main table{width:100%;margin:0 0 12px;border-collapse:collapse;font-size:13px;line-height:18px;display:block;overflow-x:auto}
+main th,main td{padding:6px 4px;border-bottom:1px solid color-mix(in srgb,var(--e-fg-2) 20%,transparent);text-align:left;vertical-align:top;overflow-wrap:anywhere;min-width:7rem}
+main th{color:var(--e-fg);font-weight:600}
+main .projet{padding:10px 12px;border-radius:12px;background:rgba(242,91,75,.16);color:var(--e-fg)}
+
+/* ——— Bouton principal : la bande prune d'En ligne, coin coupé (shell.css .ea-prim) ——— */
+.prim{width:100%;min-height:56px;padding:0 20px;border:0;background:var(--e-band);color:var(--e-on-band);display:flex;align-items:center;justify-content:center;gap:10px;font-family:inherit;font-size:17px;font-weight:600;text-decoration:none;text-align:center;cursor:pointer;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 16px) 100%,0 100%);transition:transform 90ms ease-out;-webkit-tap-highlight-color:transparent}
+.prim:active{transform:translateX(2px)}
+.prim:focus-visible{outline:2px solid var(--e-on-band);outline-offset:-4px;border-radius:0}
+
+/* ——— Accueil (présentation) ——— */
+main.home{max-width:72rem;padding:0;color:var(--e-fg)}
+.home section{padding:0 var(--gutter)}
+.sec-name{margin:0;font-size:20px;font-weight:500;line-height:1.2;color:var(--e-accent-2)}
+.sec-title{margin:6px 0 0;font-size:34px;font-weight:600;line-height:1.1;letter-spacing:-1px;color:var(--e-fg)}
+.sub{margin:10px 0 0;font-size:15px;line-height:22px;color:var(--e-fg-2);max-width:34rem}
+.hero{display:grid;gap:32px;padding-top:36px!important}
+.hero h1{margin:6px 0 0;font-size:40px;font-weight:600;line-height:1.05;letter-spacing:-1.4px}
+.hero .prim{margin-top:24px;max-width:22rem}
+.hero .note{margin:10px 0 0;font-size:13px;color:var(--e-fg-2)}
+.shot{margin:0;width:min(100%,270px);justify-self:center}
+.shot img{width:100%;height:auto;border-radius:12px}
+
+/* Modes : composition de l'Accueil E (shell.css .he-*) : typographie éditoriale, signes vermillon, bande prune. */
+.modes{margin-top:56px}
+.he-m{position:relative;display:flex;align-items:center;margin:0;color:var(--e-fg)}
+.he-t{margin:0;line-height:.9;text-transform:uppercase;white-space:nowrap;font-weight:700}
+.he-sign{position:absolute;pointer-events:none}
+.he-sign path{fill:var(--e-accent)}
+.he-dia .he-cut{fill:none;stroke:var(--e-bg);stroke-width:5}
+.he-solo{height:116px}
+.he-solo .he-t{font-size:88px;letter-spacing:-4px;margin-left:-3px}
+.he-solo .he-dia{right:16px;top:13px;width:54px;height:54px}
+.he-online{height:115px;padding-left:16px;background:var(--e-band);color:var(--e-on-band);clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 24px) 100%,0 100%)}
+.he-online .he-t{font-size:46px;font-weight:600;letter-spacing:-1.8px}
+.he-amis{height:136px}
+.he-amis .he-t{display:flex;flex-direction:column;color:var(--e-accent-2);letter-spacing:-2px}
+.he-amis .he-t>span:first-child{font-size:52px;font-weight:700}
+.he-amis .he-t>span:last-child{font-size:66px;font-weight:500}
+.he-amis .he-slash{right:4px;top:12px;width:52px;height:103px}
+.mode{margin:0 0 40px}
+.mode .sub{margin-top:14px}
+@media (max-width:359px){
+  .he-solo{height:70px}.he-solo .he-t{font-size:60px}.he-solo .he-dia{top:8px;width:32px;height:32px}
+  .he-online{height:69px}.he-online .he-t{font-size:32px}
+  .he-amis{height:82px}.he-amis .he-t>span:first-child{font-size:34px}.he-amis .he-t>span:last-child{font-size:39px}.he-amis .he-slash{top:7px;height:62px}
+}
+
+/* Captures : la galerie App Store définitive (build 131), défilement horizontal au doigt et au clavier. */
+.gallery{margin-top:24px}
+.strip{display:flex;gap:12px;margin:16px calc(-1 * var(--gutter)) 0;padding:0 var(--gutter) 8px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--gutter);-webkit-overflow-scrolling:touch}
+.strip figure{flex:none;width:min(62vw,240px);margin:0;scroll-snap-align:start}
+.strip img{width:100%;height:auto;border-radius:12px;background:var(--e-surface)}
+.strip figcaption{margin-top:8px;font-size:13px;line-height:18px;color:var(--e-fg-2)}
+
+/* Listes : lignes soulignées de l'app (shell.css .ea-rep / .sh-tn-soon) */
+.rows{margin:56px 0 0}
+.rows h2{margin:0}
+.row{padding:18px 0;border-bottom:1px solid var(--e-sep)}
+.row h3{margin:0;font-size:20px;font-weight:600;letter-spacing:-.4px;line-height:1.2}
+.row p,.row ul{margin:6px 0 0;color:var(--e-fg-2)}
+.row ul{padding-left:20px}
+
+.cta{margin-top:56px}
+.cta .prim{margin-top:20px;max-width:22rem}
+.support{margin-top:56px}
+.support .links{margin:16px 0 0;padding:0;list-style:none}
+.support .links a{min-height:44px;display:inline-flex;align-items:center;font-weight:500;color:var(--e-fg)}
+
+@media (min-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr) 300px;align-items:center;column-gap:64px;padding-top:72px!important}
+  .hero h1{font-size:64px;letter-spacing:-2.4px}
+  .shot{width:300px}
+  .modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+  .rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+  .rows h2{grid-column:1/-1}
+  .strip{margin-left:0;margin-right:0;padding-left:0;padding-right:0}
+}
+
+/* ——— Pages d'invitation /t/ et de parrainage /a/ (Entre amis : salon et saisie du code) ——— */
+main.link{max-width:30rem;padding-top:36px;color:var(--e-fg)}
+main.link h1{margin:6px 0 0}
+main.link p{color:var(--e-fg-2)}
+.code{margin:28px 0 12px;min-height:72px;padding:12px;border-radius:3px;box-shadow:inset 0 0 0 1px var(--e-hi);color:var(--e-fg);display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:600;line-height:1.1;letter-spacing:.06em;font-variant-numeric:tabular-nums;word-break:break-all;text-align:center;-webkit-user-select:all;user-select:all}
+main.link .pill{width:100%;min-height:48px;font-size:16px}
+main.link .prim{margin:24px 0 16px}
+main.link small{display:block;margin-top:24px;font-size:13px;line-height:18px;color:var(--e-fg-2)}
+[hidden]{display:none!important}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
