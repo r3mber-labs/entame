@@ -70,10 +70,10 @@ main th,main td{padding:6px 4px;border-bottom:1px solid color-mix(in srgb,var(--
 main th{color:var(--e-fg);font-weight:600}
 main .projet{padding:10px 12px;border-radius:12px;background:rgba(242,91,75,.16);color:var(--e-fg)}
 
-/* ——— Bouton principal : la bande prune d'En ligne, coin coupé (shell.css .ea-prim) ——— */
-.prim{width:100%;min-height:56px;padding:0 20px;border:0;background:var(--e-band);color:var(--e-on-band);display:flex;align-items:center;justify-content:center;gap:10px;font-family:inherit;font-size:17px;font-weight:600;text-decoration:none;text-align:center;cursor:pointer;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 16px) 100%,0 100%);transition:transform 90ms ease-out;-webkit-tap-highlight-color:transparent}
-.prim:active{transform:translateX(2px)}
-.prim:focus-visible{outline:2px solid var(--e-on-band);outline-offset:-4px;border-radius:0}
+/* ——— Badge officiel App Store (Apple, FR, noir, fichier inchangé) : 48 px de haut (≥ 40 px), zone de protection = 1/4 de la hauteur (12 px) ——— */
+.badge{display:inline-block;margin:12px 0;padding:0;line-height:0;border-radius:6px}
+.badge img{width:auto;height:48px}
+.badge:focus-visible{outline-offset:4px}
 
 /* ——— Accueil (présentation) ——— */
 main.home{max-width:72rem;padding:0;color:var(--e-fg)}
@@ -83,7 +83,7 @@ main.home{max-width:72rem;padding:0;color:var(--e-fg)}
 .sub{margin:10px 0 0;font-size:15px;line-height:22px;color:var(--e-fg-2);max-width:34rem}
 .hero{display:grid;gap:32px;padding-top:36px!important}
 .hero h1{margin:6px 0 0;font-size:40px;font-weight:600;line-height:1.05;letter-spacing:-1.4px}
-.hero .prim{margin-top:24px;max-width:22rem}
+.hero .badge{margin-top:24px}
 .hero .note{margin:10px 0 0;font-size:13px;color:var(--e-fg-2)}
 .shot{margin:0;width:min(100%,270px);justify-self:center}
 .shot img{width:100%;height:auto;border-radius:12px}
@@ -129,7 +129,7 @@ main.home{max-width:72rem;padding:0;color:var(--e-fg)}
 .row ul{padding-left:20px}
 
 .cta{margin-top:56px}
-.cta .prim{margin-top:20px;max-width:22rem}
+.cta .badge{margin-top:20px}
 .support{margin-top:56px}
 .support .links{margin:16px 0 0;padding:0;list-style:none}
 .support .links a{min-height:44px;display:inline-flex;align-items:center;font-weight:500;color:var(--e-fg)}
@@ -150,7 +150,7 @@ main.link h1{margin:6px 0 0}
 main.link p{color:var(--e-fg-2)}
 .code{margin:28px 0 12px;min-height:72px;padding:12px 8px;white-space:nowrap;border-radius:3px;box-shadow:inset 0 0 0 1px var(--e-hi);color:var(--e-fg);display:flex;align-items:center;justify-content:center;font-size:clamp(24px,9vw,40px);font-weight:600;line-height:1.1;letter-spacing:.04em;font-variant-numeric:tabular-nums;text-align:center;-webkit-user-select:all;user-select:all}
 main.link .pill{width:100%;min-height:48px;font-size:16px}
-main.link .prim{margin:24px 0 16px}
+main.link .badge{margin:24px 0 16px}
 main.link small{display:block;margin-top:24px;font-size:13px;line-height:18px;color:var(--e-fg-2)}
 [hidden]{display:none!important}
 
