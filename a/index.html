@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Ajouter un ami — ENTAME</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
@@ -25,29 +25,19 @@
 <meta name="theme-color" content="#F2E5D1" media="(prefers-color-scheme: light)">
 </head>
 <body>
-<header class="site-head"><a class="wm" href="../" aria-label="ENTAME : Jeu de Tarot, accueil"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 10.42 267 85.83" width="267" height="85.83" aria-hidden="true" focusable="false"><defs><clipPath id="wm2-v1-fidele"><rect x="-1" y="14.17" width="267" height="47.08"></rect></clipPath></defs><g fill="none" stroke="#F8EAD7" stroke-width="6.81" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" clip-path="url(#wm2-v1-fidele)"><path d="M26.58 17.57H3.4V57.85H26.58M3.4 37.71H22.33"></path><path d="M44.48 61.25V17.57L72.31 57.85V14.17"></path><path d="M89.41 17.57H124.04M106.72 17.57V61.25"></path><path d="M187.86 61.25V17.57L204.19 44.15L220.52 17.57V61.25"></path><path d="M265 17.57H241.82V57.85H265M241.82 37.71H260.75"></path></g><g fill="none" stroke="#F8EAD7" stroke-width="6.81" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2"><path d="M135.5 61.25L148.89 17.57H154.77L168.16 61.25"></path></g><path d="M151.83 35.61L157.29 43.16L151.83 50.72L146.38 43.16Z" fill="#FF6047"></path><path d="M53.21 76.65H67.25M60.23 76.65V93.25M88.85 93.25L95.35 76.65H97.65L104.15 93.25M127.15 93.25V76.65H132.34A4.25 4.25 0 0 1 132.34 85.15H127.15M131.63 85.15L137.99 93.25M160.99 84.25A6.88 7.95 0 1 0 174.75 84.25A6.88 7.95 0 1 0 160.99 84.25ZM197.75 76.65H211.79M204.77 76.65V93.25" fill="none" stroke="#DAB2D3" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2"></path></svg></a></header>
+<header class="site-head"><a class="wm" href="../" aria-label="ENTAME : Jeu de Tarot, accueil"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 10.42 267 85.83" width="267" height="85.83" aria-hidden="true" focusable="false"><defs><clipPath id="wm2-v1-fidele"><rect x="-1" y="14.17" width="267" height="47.08"></rect></clipPath></defs><g fill="none" stroke="#F8EAD7" stroke-width="6.81" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" clip-path="url(#wm2-v1-fidele)"><path d="M26.58 17.57H3.4V57.85H26.58M3.4 37.71H22.33"></path><path d="M44.48 61.25V17.57L72.31 57.85V14.17"></path><path d="M89.41 17.57H124.04M106.72 17.57V61.25"></path><path d="M187.86 61.25V17.57L204.19 44.15L220.52 17.57V61.25"></path><path d="M265 17.57H241.82V57.85H265M241.82 37.71H260.75"></path></g><g fill="none" stroke="#F8EAD7" stroke-width="6.81" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2"><path d="M135.5 61.25L148.89 17.57H154.77L168.16 61.25"></path></g><path d="M151.83 35.61L157.29 43.16L151.83 50.72L146.38 43.16Z" fill="#FF6047"></path><path d="M53.21 76.65H67.25M60.23 76.65V93.25M88.85 93.25L95.35 76.65H97.65L104.15 93.25M127.15 93.25V76.65H132.34A4.25 4.25 0 0 1 132.34 85.15H127.15M131.63 85.15L137.99 93.25M160.99 84.25A6.88 7.95 0 1 0 174.75 84.25A6.88 7.95 0 1 0 160.99 84.25ZM197.75 76.65H211.79M204.77 76.65V93.25" fill="none" stroke="#DAB2D3" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2"></path></svg></a><nav class="site-nav" aria-label="Site"><a href="../support.html">Aide</a></nav></header>
 <main class="link">
   <h1>Ajouter un ami</h1>
   <div id="bloc" hidden>
     <div class="code" id="code" aria-live="polite"></div>
     <button type="button" class="pill" id="copier">Copier le code</button>
+    <p>Dans l’app : Profil › Mes amis › Ajouter un ami.</p>
   </div>
-  <p id="vide" hidden>Ce lien est incomplet. Demande à ton ami de te renvoyer son lien.</p>
-  <a class="badge" href="https://apps.apple.com/fr/app/id6837186193" rel="noopener noreferrer"><img src="../assets/img/badge-app-store-fr.svg" width="152" height="48" alt="Télécharger dans l’App Store"></a>
+  <p id="vide">Ce lien est incomplet. Demande à ton ami de te renvoyer son lien.</p>
+  <p class="sr" id="statut" role="status"></p>
+  <!-- etat:lien-cta --><p class="soon">Bientôt sur iPhone.</p><!-- /etat:lien-cta -->
 </main>
-<footer class="site-foot"><nav aria-label="Informations"><a href="../confidentialite.html">Confidentialité</a><a href="../mentions-legales.html">Mentions légales</a><a href="../support.html">Assistance</a></nav></footer>
-<script>
-(function(){
-  // Code ami : 8 caractères (sans 0 O 1 I L), ou ancien code de 10 (sans I L O U), affiché en deux groupes (ABCD-EFGH, ABCDE-FGHJK).
-  var brut=(location.hash||'').slice(1), m=/^([0-9A-HJKMNP-TV-Z]{10}|[A-HJKMNP-Z2-9]{8})$/i.exec(brut), bloc=document.getElementById('bloc'), vide=document.getElementById('vide');
-  if(!m){vide.hidden=false;return;}
-  var c=m[1].toUpperCase(), code=c.slice(0,c.length/2)+'-'+c.slice(c.length/2);
-  document.getElementById('code').textContent=code; bloc.hidden=false;
-  document.getElementById('copier').addEventListener('click',function(){
-    var b=this;
-    (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(c):Promise.reject()).then(function(){b.textContent='Code copié';},function(){b.textContent='Sélectionne le code pour le copier';});
-  });
-})();
-</script>
+<footer class="site-foot"><nav aria-label="Informations"><a href="../confidentialite.html">Confidentialité</a><a href="../mentions-legales.html">Mentions légales</a></nav></footer>
+<script src="../assets/lien.js" data-page="a"></script>
 </body>
 </html>

@@ -40,11 +40,10 @@ img,svg{display:block;max-width:100%}
 .pill{flex:none;min-width:75px;min-height:44px;padding:0 16px;border:1px solid var(--e-state);border-radius:18px;background:none;color:var(--e-state);display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:inherit;font-size:14px;font-weight:500;line-height:1;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .site-nav a.pill{padding:0 16px;color:var(--e-state);font-size:14px;margin-left:4px}
 .pill:active{opacity:.7}
-/* Mobile : une rangée, logo et « Télécharger » dans les marges de 24 px ; Le jeu et Support restent dans le pied (et le logo mène à l'accueil). */
+/* Mobile : une rangée ; « Télécharger » passe dans la page (badge du premier écran), l'accès à l'aide reste visible à toutes les largeurs. */
 @media (max-width:519px){
   .site-head{flex-wrap:nowrap;gap:8px}
-  .site-nav a:not(.pill){display:none}
-  .site-nav a.pill{margin-left:0}
+  .site-nav a.pill,.site-nav a[href="index.html"]{display:none}
 }
 
 /* ——— Pied commun ——— */
@@ -75,6 +74,9 @@ main .projet{padding:10px 12px;border-radius:12px;background:rgba(242,91,75,.16)
 .badge img{width:auto;height:48px}
 .badge:focus-visible{outline-offset:4px}
 
+/* ——— État du site : bloc réécrit par outils-site/etat.py (avant lancement : pas de commande « Télécharger », y compris dans l'en-tête des pages juridiques) ——— */
+/* etat:css */.site-nav a[href$="#telecharger"]{display:none}/* /etat:css */
+
 /* ——— Accueil (présentation) ——— */
 main.home{max-width:72rem;padding:0;color:var(--e-fg)}
 .home section{padding:0 var(--gutter)}
@@ -84,7 +86,7 @@ main.home{max-width:72rem;padding:0;color:var(--e-fg)}
 .hero{display:grid;gap:32px;padding-top:36px!important}
 .hero h1{margin:6px 0 0;font-size:40px;font-weight:600;line-height:1.05;letter-spacing:-1.4px}
 .hero .badge{margin-top:24px}
-.hero .note{margin:10px 0 0;font-size:13px;color:var(--e-fg-2)}
+.soon{margin:24px 0 0;font-size:20px;font-weight:500;line-height:1.2;color:var(--e-accent-2)}
 .shot{margin:0;width:min(100%,270px);justify-self:center}
 .shot img{width:100%;height:auto;border-radius:12px}
 
@@ -99,7 +101,7 @@ main.home{max-width:72rem;padding:0;color:var(--e-fg)}
 .he-solo .he-t{font-size:88px;letter-spacing:-4px;margin-left:-3px}
 .he-solo .he-dia{right:16px;top:13px;width:54px;height:54px}
 .he-online{height:115px;padding-left:16px;background:var(--e-band);color:var(--e-on-band);clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 24px) 100%,0 100%)}
-.he-online .he-t{font-size:46px;font-weight:600;letter-spacing:-1.8px}
+.he-online .he-t{font-size:46px;font-weight:600;letter-spacing:-1.8px;color:var(--e-on-band)}
 .he-amis{height:136px}
 .he-amis .he-t{display:flex;flex-direction:column;color:var(--e-accent-2);letter-spacing:-2px}
 .he-amis .he-t>span:first-child{font-size:52px;font-weight:700}
@@ -113,10 +115,11 @@ main.home{max-width:72rem;padding:0;color:var(--e-fg)}
   .he-amis{height:82px}.he-amis .he-t>span:first-child{font-size:34px}.he-amis .he-t>span:last-child{font-size:39px}.he-amis .he-slash{top:7px;height:62px}
 }
 
-/* Captures : la galerie App Store définitive (build 131), défilement horizontal au doigt et au clavier. */
+/* Captures : la galerie App Store définitive (build 131), défilement horizontal au doigt et au clavier ; la capture suivante dépasse toujours, c'est l'indice de défilement. */
 .gallery{margin-top:24px}
 .strip{display:flex;gap:12px;margin:16px calc(-1 * var(--gutter)) 0;padding:0 var(--gutter) 8px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--gutter);-webkit-overflow-scrolling:touch}
-.strip figure{flex:none;width:min(62vw,240px);margin:0;scroll-snap-align:start}
+.strip{scrollbar-width:thin;scrollbar-color:var(--e-edge) transparent}
+.strip figure{flex:none;width:min(58vw,240px);margin:0;scroll-snap-align:start}
 .strip img{width:100%;height:auto;border-radius:12px;background:var(--e-surface)}
 .strip figcaption{margin-top:8px;font-size:13px;line-height:18px;color:var(--e-fg-2)}
 
@@ -128,11 +131,6 @@ main.home{max-width:72rem;padding:0;color:var(--e-fg)}
 .row p,.row ul{margin:6px 0 0;color:var(--e-fg-2)}
 .row ul{padding-left:20px}
 
-.cta{margin-top:56px}
-.cta .badge{margin-top:20px}
-.support{margin-top:56px}
-.support .links{margin:16px 0 0;padding:0;list-style:none}
-.support .links a{min-height:44px;display:inline-flex;align-items:center;font-weight:500;color:var(--e-fg)}
 
 @media (min-width:900px){
   .hero{grid-template-columns:minmax(0,1fr) 300px;align-items:center;column-gap:64px;padding-top:72px!important}
@@ -151,6 +149,8 @@ main.link p{color:var(--e-fg-2)}
 .code{margin:28px 0 12px;min-height:72px;padding:12px 8px;white-space:nowrap;border-radius:3px;box-shadow:inset 0 0 0 1px var(--e-hi);color:var(--e-fg);display:flex;align-items:center;justify-content:center;font-size:clamp(24px,9vw,40px);font-weight:600;line-height:1.1;letter-spacing:.04em;font-variant-numeric:tabular-nums;text-align:center;-webkit-user-select:all;user-select:all}
 main.link .pill{width:100%;min-height:48px;font-size:16px}
 main.link .badge{margin:24px 0 16px}
+main.link .soon{margin:24px 0 0;font-size:16px}
+main.link #bloc p{margin:12px 0 0}
 [hidden]{display:none!important}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
