@@ -11,7 +11,7 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="ENTAME">
 <meta property="og:title" content="Rejoindre une table — ENTAME">
-<meta property="og:description" content="Rejoignez une table Entre amis.">
+<meta property="og:description" content="Rejoins une table Entre amis.">
 <meta property="og:url" content="https://tarot.r3mberlabs.com/t/">
 <meta property="og:image" content="https://tarot.r3mberlabs.com/assets/img/partage-1200x630.jpg">
 <meta property="og:image:width" content="1200">
@@ -32,7 +32,7 @@
     <div class="code" id="code" aria-live="polite"></div>
     <button type="button" class="pill" id="copier">Copier le code</button>
   </div>
-  <p id="vide" hidden>Ce lien est incomplet. Demandez à votre ami de vous renvoyer son invitation.</p>
+  <p id="vide" hidden>Ce lien est incomplet. Demande à ton ami de te renvoyer son invitation.</p>
   <a class="badge" href="https://apps.apple.com/fr/app/id6837186193" rel="noopener noreferrer"><img src="../assets/img/badge-app-store-fr.svg" width="152" height="48" alt="Télécharger dans l’App Store"></a>
 </main>
 <footer class="site-foot"><nav aria-label="Informations"><a href="../confidentialite.html">Confidentialité</a><a href="../mentions-legales.html">Mentions légales</a><a href="../support.html">Assistance</a></nav></footer>
@@ -44,7 +44,7 @@
   document.getElementById('code').textContent=code; bloc.hidden=false;
   document.getElementById('copier').addEventListener('click',function(){
     var b=this;
-    (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(m[1]):Promise.reject()).then(function(){b.textContent='Code copié';},function(){b.textContent='Sélectionnez le code pour le copier';});
+    (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(m[1]):Promise.reject()).then(function(){b.textContent='Code copié';},function(){b.textContent='Sélectionne le code pour le copier';});
   });
 })();
 </script>
