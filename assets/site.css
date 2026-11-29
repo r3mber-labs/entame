@@ -74,9 +74,6 @@ main .projet{padding:10px 12px;border-radius:12px;background:rgba(242,91,75,.16)
 .badge img{width:auto;height:48px}
 .badge:focus-visible{outline-offset:4px}
 
-/* ——— État du site : bloc réécrit par outils-site/etat.py (avant lancement : pas de commande « Télécharger », y compris dans l'en-tête des pages juridiques) ——— */
-/* etat:css */.site-nav a[href$="#telecharger"]{display:none}/* /etat:css */
-
 /* ——— Accueil (présentation) ——— */
 main.home{max-width:72rem;padding:0;color:var(--e-fg)}
 .home section{padding:0 var(--gutter)}
