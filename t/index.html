@@ -5,49 +5,40 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>ENTAME — rejoindre une table</title>
-<style>
-:root{color-scheme:light dark;--bg:#f4ede1;--ink:#1d1a22;--muted:#5d5866;--plum:#4a2a55;--line:#d9cfc0}
-@media (prefers-color-scheme:dark){:root{--bg:#0e0f13;--ink:#f3f1ea;--muted:#a8a4b0;--plum:#d6b3e0;--line:#2c2e36}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,sans-serif}
-main{max-width:30rem;margin:0 auto;padding:2.5rem 1.25rem 3rem;text-align:center}
-h1{margin:0 0 .75rem;font-size:1.6rem;line-height:1.2;color:var(--plum)}
-p{margin:0 0 1rem}
-.code{font:700 2rem ui-monospace,Menlo,monospace;letter-spacing:.08em;margin:1.25rem 0;padding:.9rem;border:1px solid var(--line);border-radius:14px;word-break:break-all}
-a.btn,button{display:block;width:100%;min-height:52px;margin:.6rem 0;padding:.8rem;border:0;border-radius:14px;font:600 1.05rem system-ui,sans-serif;text-decoration:none;cursor:pointer}
-a.btn{background:var(--plum);color:var(--bg);line-height:1.6}
-button{background:transparent;color:var(--plum);border:1px solid var(--plum)}
-small{display:block;margin-top:1.5rem;color:var(--muted);font-size:.9rem}
-a{color:var(--plum)}
-[hidden]{display:none}
-</style>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Rejoindre une table — ENTAME</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="ENTAME">
+<meta property="og:title" content="Rejoindre une table — ENTAME">
+<meta property="og:description" content="Rejoins une table Entre amis.">
+<meta property="og:url" content="https://tarot.r3mberlabs.com/t/">
+<meta property="og:image" content="https://tarot.r3mberlabs.com/assets/img/partage-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mot-symbole ENTAME Tarot et capture de l’app : une table de Tarot à 4 joueurs.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/img/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+<meta name="theme-color" content="#090A0D" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F2E5D1" media="(prefers-color-scheme: light)">
 </head>
 <body>
-<main>
-  <h1>Rejoindre une table de Tarot</h1>
-  <p id="intro">Vous êtes invité à une table « Entre amis » sur ENTAME.</p>
+<header class="site-head"><a class="wm" href="../" aria-label="ENTAME : Jeu de Tarot, accueil"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 10.42 267 85.83" width="267" height="85.83" aria-hidden="true" focusable="false"><defs><clipPath id="wm2-v1-fidele"><rect x="-1" y="14.17" width="267" height="47.08"></rect></clipPath></defs><g fill="none" stroke="#F8EAD7" stroke-width="6.81" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" clip-path="url(#wm2-v1-fidele)"><path d="M26.58 17.57H3.4V57.85H26.58M3.4 37.71H22.33"></path><path d="M44.48 61.25V17.57L72.31 57.85V14.17"></path><path d="M89.41 17.57H124.04M106.72 17.57V61.25"></path><path d="M187.86 61.25V17.57L204.19 44.15L220.52 17.57V61.25"></path><path d="M265 17.57H241.82V57.85H265M241.82 37.71H260.75"></path></g><g fill="none" stroke="#F8EAD7" stroke-width="6.81" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2"><path d="M135.5 61.25L148.89 17.57H154.77L168.16 61.25"></path></g><path d="M151.83 35.61L157.29 43.16L151.83 50.72L146.38 43.16Z" fill="#FF6047"></path><path d="M53.21 76.65H67.25M60.23 76.65V93.25M88.85 93.25L95.35 76.65H97.65L104.15 93.25M127.15 93.25V76.65H132.34A4.25 4.25 0 0 1 132.34 85.15H127.15M131.63 85.15L137.99 93.25M160.99 84.25A6.88 7.95 0 1 0 174.75 84.25A6.88 7.95 0 1 0 160.99 84.25ZM197.75 76.65H211.79M204.77 76.65V93.25" fill="none" stroke="#DAB2D3" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2"></path></svg></a><nav class="site-nav" aria-label="Site"><a href="../support.html">Aide</a></nav></header>
+<main class="link">
+  <h1>Rejoindre une table</h1>
   <div id="bloc" hidden>
     <div class="code" id="code" aria-live="polite"></div>
-    <button type="button" id="copier">Copier le code</button>
+    <button type="button" class="pill" id="copier">Copier le code</button>
+    <p>Dans l’app : Entre amis › Rejoindre, puis saisis ce code.</p>
+    <p>Invitation expirée ? Demande-en une nouvelle à ton ami.</p>
   </div>
-  <p id="vide" hidden>Ce lien est incomplet. Demandez à votre ami de vous renvoyer son invitation.</p>
-  <a class="btn" href="https://apps.apple.com/fr/app/id6837186193" rel="noopener noreferrer">Télécharger ENTAME sur l'App Store</a>
-  <p>Application déjà installée ? Ouvrez ce lien depuis Messages ou Notes, ou saisissez le code dans ENTAME : Jouer › Entre amis › Rejoindre.</p>
-  <small>ENTAME : Jeu de Tarot, édité par R3mber Labs. Cette page ne dépose aucun traceur et ne transmet pas le code affiché. <a href="/confidentialite.html">Confidentialité</a> · <a href="/">Assistance</a></small>
+  <p id="vide">Ce lien est incomplet. Demande à ton ami de te renvoyer son invitation.</p>
+  <p class="sr" id="statut" role="status"></p>
+  <p class="soon">Bientôt sur iPhone.</p>
 </main>
-<script>
-(function(){
-  var brut=(location.hash||'').slice(1), m=/^(\d{6})\.[0-9a-z]{1,8}\.[A-Za-z0-9_-]{22}$/.exec(brut), bloc=document.getElementById('bloc'), vide=document.getElementById('vide');
-  if(!m){vide.hidden=false;return;}
-  var code=m[1].slice(0,3)+' '+m[1].slice(3);
-  document.getElementById('code').textContent=code; bloc.hidden=false;
-  document.getElementById('copier').addEventListener('click',function(){
-    var b=this;
-    (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(m[1]):Promise.reject()).then(function(){b.textContent='Code copié';},function(){b.textContent='Sélectionnez le code pour le copier';});
-  });
-})();
-</script>
+<footer class="site-foot"><nav aria-label="Informations"><a href="../confidentialite.html">Confidentialité</a><a href="../mentions-legales.html">Mentions légales</a></nav></footer>
+<script src="../assets/lien.js" data-page="t"></script>
 </body>
 </html>
