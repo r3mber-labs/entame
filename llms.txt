@@ -1,0 +1,20 @@
+# ENTAME Tarot
+
+> ENTAME Tarot est un jeu de tarot français pour iPhone et iPad, édité par R3mber Labs. On y joue à 3, 4 ou 5 joueurs, en solo hors connexion, en ligne ou entre amis sur une table privée.
+
+- Modes : solo hors connexion contre des joueurs virtuels, partie rapide en ligne, table privée entre amis rejointe avec un code à six chiffres. Le compte est facultatif.
+- Règles : tarot français, prise, garde, garde sans ou garde contre. À cinq, le preneur appelle un roi. Poignées, chelem, Petit au bout et Excuse font partie du jeu.
+- Prise en main : un tutoriel guide la première donne, le jeu compte les points, les bouts et les plis.
+- Sans publicité ni achat intégré. On ne mise et on ne gagne pas d’argent.
+- Âge : réservé aux personnes de 15 ans et plus.
+
+## Pages
+
+- [Accueil](https://tarot.r3mberlabs.com/): présentation du jeu, des modes et des règles.
+- [Assistance](https://tarot.r3mberlabs.com/support.html): aide, notifications, suppression des données et contact du support.
+
+## Informations légales
+
+- [Conditions d’utilisation](https://tarot.r3mberlabs.com/conditions.html)
+- [Confidentialité](https://tarot.r3mberlabs.com/confidentialite.html)
+- [Mentions légales](https://tarot.r3mberlabs.com/mentions-legales.html)

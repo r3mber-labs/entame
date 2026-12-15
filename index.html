@@ -1,59 +1,201 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-type="software">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ENTAME : Jeu de Tarot</title>
-<meta name="description" content="Le Tarot français sur iPhone, sans publicité. Joue à 3, 4 ou 5, en solo, en ligne ou entre amis.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ENTAME Tarot — Jeu de tarot français sur iPhone et iPad</title>
+<meta name="description" content="Avec ENTAME Tarot, joue au tarot français à 3, 4 ou 5 sur iPhone et iPad. En solo hors connexion, en ligne ou entre amis sur une table privée.">
 
 <link rel="canonical" href="https://tarot.r3mberlabs.com/">
+<meta name="theme-color" content="#100e10">
+<meta name="page-type" content="software">
+<meta name="site-kind" content="gaming">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:site_name" content="ENTAME">
-<meta property="og:title" content="ENTAME : Jeu de Tarot">
-<meta property="og:description" content="Le Tarot français sur iPhone, sans publicité. Joue à 3, 4 ou 5, en solo, en ligne ou entre amis.">
+<meta property="og:site_name" content="ENTAME Tarot">
+<meta property="og:title" content="ENTAME Tarot · À 3, 4 ou 5 sur iPhone et iPad">
+<meta property="og:description" content="On est deux. On joue à quatre ? Avec ENTAME Tarot, joue en solo hors connexion, en ligne ou entre amis sur une table privée.">
 <meta property="og:url" content="https://tarot.r3mberlabs.com/">
 <meta property="og:image" content="https://tarot.r3mberlabs.com/assets/img/partage-1200x630.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mot-symbole ENTAME Tarot et capture de l’app : une table de Tarot à 4 joueurs.">
+<meta property="og:image:alt" content="ENTAME Tarot et une table de tarot à quatre dans l’application.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.css"><link rel="icon" href="assets/img/icon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><meta name="theme-color" content="#090A0D" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#F2E5D1" media="(prefers-color-scheme: light)">
-<link rel="preload" href="assets/fonts/Outfit-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/img/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preload" href="jeu/ArchivoBlack-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="jeu/table.css">
+<script defer src="jeu/gsap.min.js"></script>
+<script defer src="jeu/table.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "url": "https://tarot.r3mberlabs.com/", "@type": "MobileApplication", "name": "ENTAME Tarot", "operatingSystem": "iOS, iPadOS", "applicationCategory": "GameApplication", "inLanguage": "fr", "image": "https://tarot.r3mberlabs.com/jeu/icone-200.png", "author": {"@type": "Organization", "name": "r3mber", "url": "https://r3mberlabs.com/"}}</script>
 </head>
-<body>
-<header class="site-head"><a class="wm" href="index.html" aria-label="ENTAME : Jeu de Tarot, accueil"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 10.42 267 85.83" width="267" height="85.83" aria-hidden="true" focusable="false"><defs><clipPath id="wm2-v1-fidele"><rect x="-1" y="14.17" width="267" height="47.08"></rect></clipPath></defs><g fill="none" stroke="#F8EAD7" stroke-width="6.81" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" clip-path="url(#wm2-v1-fidele)"><path d="M26.58 17.57H3.4V57.85H26.58M3.4 37.71H22.33"></path><path d="M44.48 61.25V17.57L72.31 57.85V14.17"></path><path d="M89.41 17.57H124.04M106.72 17.57V61.25"></path><path d="M187.86 61.25V17.57L204.19 44.15L220.52 17.57V61.25"></path><path d="M265 17.57H241.82V57.85H265M241.82 37.71H260.75"></path></g><g fill="none" stroke="#F8EAD7" stroke-width="6.81" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2"><path d="M135.5 61.25L148.89 17.57H154.77L168.16 61.25"></path></g><path d="M151.83 35.61L157.29 43.16L151.83 50.72L146.38 43.16Z" fill="#FF6047"></path><path d="M53.21 76.65H67.25M60.23 76.65V93.25M88.85 93.25L95.35 76.65H97.65L104.15 93.25M127.15 93.25V76.65H132.34A4.25 4.25 0 0 1 132.34 85.15H127.15M131.63 85.15L137.99 93.25M160.99 84.25A6.88 7.95 0 1 0 174.75 84.25A6.88 7.95 0 1 0 160.99 84.25ZM197.75 76.65H211.79M204.77 76.65V93.25" fill="none" stroke="#DAB2D3" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2"></path></svg></a><nav class="site-nav" aria-label="Site"><a href="index.html" aria-current="page">Le jeu</a><a href="support.html">Aide</a></nav></header>
-<main class="home">
-<section class="hero">
-<div id="telecharger">
-<h1>Joue seul, en ligne ou avec tes amis.</h1>
-<p class="sub">Le Tarot français à 3, 4 ou 5 joueurs, sans publicité.</p>
-<p class="soon">Bientôt sur iPhone.</p>
-</div>
-<figure class="shot"><img src="assets/img/capture-01.jpg" width="540" height="1173" fetchpriority="high" decoding="async" alt="Une table Entre amis à 4 joueurs : le 17 d’atout remporte le pli."></figure>
+<body id="haut">
+<a href="#affiche" class="skip">Aller au contenu</a>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19M12 3l9 9-9 9" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
+<header>
+  <a class="brand" href="#haut"><img src="jeu/icone-88.png" width="44" height="44" alt="Accueil"> <span>ENTAME Tarot <span>sur iPhone et iPad</span></span></a>
+  <nav aria-label="Navigation principale">
+    <a class="wide" href="#ecrans">Le jeu</a>
+    <a href="#main">La donne</a>
+    <a class="wide" href="#regles">Les règles</a>
+    <a href="support.html">Aide</a>
+    
+  </nav>
+</header>
+<main>
+<section id="affiche" aria-labelledby="titre" data-enter>
+  <div class="affiche-art"><h1 id="titre"><img src="jeu/geste.webp" srcset="jeu/geste-m.webp 800w, jeu/geste-l.webp 1160w, jeu/geste.webp 1672w" sizes="(max-width: 700px) 100vw,79vw" width="1672" height="941" alt="ENTAME Tarot, jeu de tarot français sur iPhone et iPad" fetchpriority="high"></h1>
+
+  </div>
+  <a class="proof" href="jeu/ecran-1-1320.webp" data-slide="0" aria-label="Agrandir la table à quatre">
+    <img src="jeu/ecran-1-360.webp" srcset="jeu/ecran-1-360.webp 360w, jeu/ecran-1-480.webp 480w, jeu/ecran-1-720.webp 720w, jeu/ecran-1-1320.webp 1320w" sizes="(max-width:700px) 44vw, 21vw" width="1320" height="2868" alt="Table à quatre. Le 17 d’atout vient d’être joué.">
+    <span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 14v7h7m11-11V3h-7M3 21 21 3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+  </a>
+  <div class="opening">
+    <p class="question">On est deux.<br><em>On joue à quatre&nbsp;?</em></p>
+    <p class="formats"><strong>À 3, 4 ou 5 joueurs</strong>En solo hors connexion, en ligne ou entre amis sur une table privée.</p>
+    <a class="action" href="#amis">Entre amis <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
 </section>
+<section id="amis">
+  <div class="looks">
+    <img width="1672" height="941" loading="lazy" src="jeu/champ.webp" srcset="jeu/champ-m.webp 800w, jeu/champ.webp 1672w" sizes="50vw" alt="Un joueur retient son sourire et regarde à droite.">
+    <img width="1672" height="941" loading="lazy" src="jeu/contrechamp.webp" srcset="jeu/contrechamp-m.webp 800w, jeu/contrechamp.webp 1672w" sizes="50vw" alt="Sa partenaire de table lui rend son regard.">
 
-<section class="modes" aria-label="Modes de jeu">
-<div class="mode"><div class="he-m he-solo"><svg class="he-sign he-dia" viewBox="-27 -27 54 54" aria-hidden="true" focusable="false"><g transform="rotate(-18)"><path d="M0-26.1 18.85 0 0 26.1-18.85 0Z"/><path class="he-cut" d="M-24 1H24"/></g></svg><h2 class="he-t">Solo</h2></div><p class="sub">Entraîne-toi seul contre l’ordinateur, à 3, 4 ou 5 joueurs, à ton rythme.</p></div>
-<div class="mode"><div class="he-m he-online"><h2 class="he-t">En ligne</h2></div><p class="sub">Lance une partie à 3, 4 ou 5 joueurs et joue une donne complète : enchères, chien, écart, annonces et décompte automatique.</p></div>
-<div class="mode"><div class="he-m he-amis"><svg class="he-sign he-slash" viewBox="0 0 52 103" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0H28L52 103H24Z"/></svg><h2 class="he-t"><span>Entre</span><span>amis</span></h2></div><p class="sub">Crée une table, partage son code à 6 chiffres et retrouve tes amis à 3, 4 ou 5. Ou rejoins la table d’un ami avec son code.</p></div>
+  </div>
+  <div class="pair">
+    <h2>Tu as<br>le code&#8239;?</h2>
+    <div>
+      <p>Dans «&nbsp;Entre amis&nbsp;», ouvre une table à quatre. Envoie le code à six chiffres à ton ami. Dès que vous êtes prêts, deux joueurs virtuels vous rejoignent.</p>
+      <a class="line" href="jeu/ecran-1-1320.webp" data-slide="0">Voir la table à quatre <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </div>
 </section>
-
-<section class="gallery">
-<div class="strip" tabindex="0" role="region" aria-label="Captures de l’application, défilement horizontal"><figure><img src="assets/img/capture-02.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="À 3, 4 ou 5 joueurs. Une table à 5 joueurs, avec une émote reçue."><figcaption>À 3, 4 ou 5 joueurs.</figcaption></figure><figure><img src="assets/img/capture-03.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Retrouvez vos amis. Le salon Ta table : cinq joueurs autour du tapis, prêts à lancer la partie."><figcaption>Retrouvez vos amis.</figcaption></figure><figure><img src="assets/img/capture-04.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Jouez. Progressez. Une victoire de plus 120 points, puis plus 40 XP au Bilan."><figcaption>Jouez. Progressez.</figcaption></figure><figure><img src="assets/img/capture-05.jpg" width="540" height="1173" loading="lazy" decoding="async" alt="Un Tarot à votre image. La Collection : cartes Épuré clair, Épuré sombre, Nocturne et Pochoir."><figcaption>Un Tarot à votre image.</figcaption></figure></div>
+<section id="main">
+  <div class="move">
+    <h2>Où est passé<br><em>le Petit&nbsp;?</em></h2>
+    <p id="story" aria-live="polite">À quatre, tu reçois 18 cartes. Repère le Petit, l’atout numéro 1, entre le 10 et l’Excuse.</p>
+    <div class="controls" hidden>
+      <button class="action" id="play" aria-controls="hand">Jouer le 17</button>
+      <button id="son" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z M16 9q3 3 0 6 M19 6q6 6 0 12" fill="none" stroke="currentColor" stroke-width="1.8"/><path class="mute" d="M3 3l18 18" stroke="currentColor" stroke-width="2"/></svg><span aria-live="polite">Bruits de cartes</span></button>
+    </div>
+    <noscript><p>Une fois le 17 joué, le Petit reste entre le 10 et l’Excuse. Les treize cartes des deux rangées du bas gardent leur place.</p></noscript>
+  </div>
+  <div class="demo">
+    <div id="hand" role="img" aria-label="Main de 18 cartes. Le Petit est en haut, entre le 10 et l’Excuse.">
+        <img loading="lazy" src="jeu/21-T.svg" alt="" width="90" height="130" data-id="21-T" style="--x1:11.79487%;--y1:6.45161%;--r1:-3.6deg;--x2:18.46154%;--y2:6.45161%;--r2:-2.7deg;">
+        <img loading="lazy" src="jeu/17-T.svg" alt="" width="90" height="130" data-id="17-T" style="--x1:25.12821%;--y1:5.48387%;--r1:-1.8deg;--x2:25.64103%;--y2:-46.77419%;--r2:-15deg;">
+        <img loading="lazy" src="jeu/10-T.svg" alt="" width="90" height="130" data-id="10-T" style="--x1:38.46154%;--y1:5.16129%;--r1:0deg;--x2:31.79487%;--y2:5.30466%;--r2:-0.9deg;">
+        <img loading="lazy" src="jeu/1-T.svg" alt="" width="90" height="130" data-id="1-T" style="--x1:51.79487%;--y1:5.48387%;--r1:1.8deg;--x2:45.12821%;--y2:5.30466%;--r2:0.9deg;">
+        <img loading="lazy" src="jeu/EX-T.svg" alt="" width="90" height="130" data-id="EX-T" style="--x1:65.12821%;--y1:6.45161%;--r1:3.6deg;--x2:58.46154%;--y2:6.45161%;--r2:2.7deg;">
+        <img loading="lazy" src="jeu/C-S.svg" alt="" width="90" height="130" data-id="C-S" style="--x1:4.35897%;--y1:30.32258%;--r1:-5.4deg;--x2:4.35897%;--y2:30.32258%;--r2:-5.4deg;">
+        <img loading="lazy" src="jeu/9-S.svg" alt="" width="90" height="130" data-id="9-S" style="--x1:15.7265%;--y1:29.60573%;--r1:-3.6deg;--x2:15.7265%;--y2:29.60573%;--r2:-3.6deg;">
+        <img loading="lazy" src="jeu/6-S.svg" alt="" width="90" height="130" data-id="6-S" style="--x1:27.09402%;--y1:29.17563%;--r1:-1.8deg;--x2:27.09402%;--y2:29.17563%;--r2:-1.8deg;">
+        <img loading="lazy" src="jeu/R-H.svg" alt="" width="90" height="130" data-id="R-H" style="--x1:38.46154%;--y1:29.03226%;--r1:0deg;--x2:38.46154%;--y2:29.03226%;--r2:0deg;">
+        <img loading="lazy" src="jeu/10-H.svg" alt="" width="90" height="130" data-id="10-H" style="--x1:49.82906%;--y1:29.17563%;--r1:1.8deg;--x2:49.82906%;--y2:29.17563%;--r2:1.8deg;">
+        <img loading="lazy" src="jeu/8-H.svg" alt="" width="90" height="130" data-id="8-H" style="--x1:61.19658%;--y1:29.60573%;--r1:3.6deg;--x2:61.19658%;--y2:29.60573%;--r2:3.6deg;">
+        <img loading="lazy" src="jeu/3-H.svg" alt="" width="90" height="130" data-id="3-H" style="--x1:72.5641%;--y1:30.32258%;--r1:5.4deg;--x2:72.5641%;--y2:30.32258%;--r2:5.4deg;">
+        <img loading="lazy" src="jeu/D-D.svg" alt="" width="90" height="130" data-id="D-D" style="--x1:5.12821%;--y1:54.19355%;--r1:-4.5deg;--x2:5.12821%;--y2:54.19355%;--r2:-4.5deg;">
+        <img loading="lazy" src="jeu/7-D.svg" alt="" width="90" height="130" data-id="7-D" style="--x1:18.46154%;--y1:53.36774%;--r1:-2.7deg;--x2:18.46154%;--y2:53.36774%;--r2:-2.7deg;">
+        <img loading="lazy" src="jeu/1-D.svg" alt="" width="90" height="130" data-id="1-D" style="--x1:31.79487%;--y1:52.95484%;--r1:-0.9deg;--x2:31.79487%;--y2:52.95484%;--r2:-0.9deg;">
+        <img loading="lazy" src="jeu/V-C.svg" alt="" width="90" height="130" data-id="V-C" style="--x1:45.12821%;--y1:52.95484%;--r1:0.9deg;--x2:45.12821%;--y2:52.95484%;--r2:0.9deg;">
+        <img loading="lazy" src="jeu/6-C.svg" alt="" width="90" height="130" data-id="6-C" style="--x1:58.46154%;--y1:53.36774%;--r1:2.7deg;--x2:58.46154%;--y2:53.36774%;--r2:2.7deg;">
+        <img loading="lazy" src="jeu/2-C.svg" alt="" width="90" height="130" data-id="2-C" style="--x1:71.79487%;--y1:54.19355%;--r1:4.5deg;--x2:71.79487%;--y2:54.19355%;--r2:4.5deg;">
+    </div>
+    <small><span id="hint" hidden>Touche le 17 ou glisse-le vers le haut.</span> <span>Donne reconstituée · Pochoir</span></small>
+  </div>
 </section>
+<section id="roi">
+  <div class="portrait">
+    <img loading="lazy" width="1774" height="887" src="jeu/roi.webp" srcset="jeu/roi-m.webp 800w, jeu/roi.webp 1774w" sizes="(max-width:700px) 100vw, 55vw" alt="Un joueur cache son sourire derrière ses cartes.">
 
-<section class="rows">
-<div><h2 class="sec-title">Une table lisible, des cartes nettes.</h2></div>
-<div class="row"><h3>Les règles du Tarot français</h3><ul><li>Prise, Garde, Garde sans, Garde contre</li><li>Appel au roi à 5 joueurs</li><li>Poignées, chelem, petit au bout, Excuse</li><li>Points, bouts et plis suivis pendant la donne</li></ul></div>
-<div class="row"><h3>Apprendre à jouer</h3><p>Un tutoriel te guide pas à pas dans ta première donne. Il reste accessible à tout moment.</p></div>
-<div class="row"><h3>Un Tarot à ton image</h3><p>Choisis tes cartes, de l’Épuré clair à l’Épuré sombre, et débloque Nocturne et Pochoir en jouant.</p></div>
-<div class="row"><h3>Progresser</h3><p>Relève des Défis quotidiens et hebdomadaires, gagne de l’expérience et suis tes statistiques.</p></div>
-<div class="row"><h3>Un jeu respectueux</h3><ul><li>Aucune mise, aucun gain d’argent</li><li>Aucune publicité</li><li>Signalement des comportements abusifs</li></ul></div>
+    <h2>Qui a le roi<br><em>de pique&nbsp;?</em></h2>
+  </div>
+  <div class="collection">
+    <p>À cinq, le preneur appelle un roi. Si tu as ce roi, tu joues avec lui. À toi de garder le secret jusqu’à ce que la carte sorte.</p>
+    <div class="cardstage">
+      <button class="step prev" hidden aria-label="Collection précédente"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button id="king" disabled aria-label="Retourner le roi de pique" aria-describedby="deck">
+        <span><img src="jeu/pochoir-R-S.svg" alt="Roi de pique Pochoir" loading="lazy" width="90" height="130"><img src="jeu/pochoir-dos.svg" alt="" loading="lazy" width="90" height="130"></span>
+      </button>
+      <button class="step next" hidden aria-label="Collection suivante"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+    <p id="deck" aria-live="polite">Pochoir · Roi de pique</p>
+    <button class="line" id="flip" hidden>Retourner la carte</button>
+  </div>
 </section>
-
-
+<section id="ecrans" aria-labelledby="gallery-title">
+  <h2 id="gallery-title">Le jeu <em>en images.</em></h2>
+  <div class="strip" role="group" aria-label="Cinq écrans du jeu">
+    <a href="jeu/ecran-1-1320.webp" data-slide="0" data-label="À quatre" data-story="Le 17 d’atout remporte le pli. Les cartes battues s’assombrissent.">
+      <img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/ecran-1-360.webp" srcset="jeu/ecran-1-360.webp 360w, jeu/ecran-1-480.webp 480w, jeu/ecran-1-720.webp 720w, jeu/ecran-1-1320.webp 1320w" sizes="(max-width:700px) 51vw, 24vw" alt="Table à quatre, le 17 d’atout prend le pli">
+    </a>
+    <a href="jeu/ecran-2-1320.webp" data-slide="1" data-label="À cinq" data-story="Une émote «&nbsp;Fou rire&nbsp;» s’invite à la table. Le partenaire reste caché.">
+      <img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/ecran-2-360.webp" srcset="jeu/ecran-2-360.webp 360w, jeu/ecran-2-480.webp 480w, jeu/ecran-2-720.webp 720w, jeu/ecran-2-1320.webp 1320w" sizes="(max-width:700px) 51vw, 24vw" alt="Table à cinq, émote Fou rire, partenaire caché">
+    </a>
+    <a href="jeu/ecran-3-1320.webp" data-slide="2" data-label="Entre amis" data-story="Les cinq places sont prises. Il ne reste plus qu’à lancer la partie.">
+      <img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/ecran-3-360.webp" srcset="jeu/ecran-3-360.webp 360w, jeu/ecran-3-480.webp 480w, jeu/ecran-3-720.webp 720w, jeu/ecran-3-1320.webp 1320w" sizes="(max-width:700px) 51vw, 24vw" alt="Salon Ta table, cinq joueurs réunis">
+    </a>
+    <a href="jeu/ecran-4-1320.webp" data-slide="3" data-label="Le bilan" data-story="40 XP de plus. Margot778 vient de passer au niveau 11.">
+      <img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/ecran-4-360.webp" srcset="jeu/ecran-4-360.webp 360w, jeu/ecran-4-480.webp 480w, jeu/ecran-4-720.webp 720w, jeu/ecran-4-1320.webp 1320w" sizes="(max-width:700px) 51vw, 24vw" alt="Bilan de progression, 40 XP et niveau 11">
+    </a>
+    <a href="jeu/ecran-5-1320.webp" data-slide="4" data-label="Les cartes" data-story="Épuré clair ou sombre, Nocturne et Pochoir. Quatre dessins pour les mêmes 78 cartes.">
+      <img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/ecran-5-360.webp" srcset="jeu/ecran-5-360.webp 360w, jeu/ecran-5-480.webp 480w, jeu/ecran-5-720.webp 720w, jeu/ecran-5-1320.webp 1320w" sizes="(max-width:700px) 51vw, 24vw" alt="Collection des quatre jeux de cartes">
+    </a>
+  </div>
+  <div class="editor" hidden>
+    <div class="pages">
+      <button class="step prev" aria-label="Écran précédent"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <span id="rank" aria-hidden="true"></span>
+      <button class="step next" aria-label="Écran suivant"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+    <div aria-live="polite" aria-atomic="true"><h3></h3><p></p></div>
+    <button class="line" id="expand">Agrandir l’écran <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  </div>
+</section>
+<section id="regles">
+  <h2>Avant<br>la donne.</h2>
+  <div>
+    <details open><summary>Comment jouer à 3, 4 ou 5&nbsp;?</summary>
+      <dl class="modes">
+        <dt>Solo hors connexion</dt><dd>Joue contre des joueurs virtuels, même sans réseau.</dd>
+        <dt>En ligne</dt><dd>Lance une partie rapide pour rejoindre d’autres joueurs.</dd>
+        <dt>Entre amis</dt><dd>Ouvre une table privée ou rejoins celle de tes amis avec leur code à six chiffres.</dd>
+      </dl>
+      <p>Le compte est facultatif.</p>
+    </details>
+    <details><summary>Je débute. Par où commencer&nbsp;?</summary><p>Le tutoriel te guide pendant ta première donne. Tu peux le reprendre à tout moment. Le jeu suit les points, les bouts et les plis, puis fait les comptes.</p></details>
+    <details><summary>Quelles règles de tarot&nbsp;?</summary><p>Prise, garde, garde sans ou garde contre. Selon le contrat, le preneur utilise ou laisse le chien. À cinq, le détenteur du roi appelé fait équipe avec le preneur. Si le roi est dans le chien, le preneur joue seul. Poignées, chelem, Petit au bout et Excuse font partie du jeu.</p></details>
+    <details><summary>Comment changer de cartes&nbsp;?</summary><p>Dans la collection, choisis Épuré clair ou Épuré sombre. Tu peux débloquer Nocturne et Pochoir en jouant. Les défis quotidiens et hebdomadaires et les statistiques te permettent de suivre ta progression. Les tables privées ne rapportent pas d’expérience.</p></details>
+    <details><summary>À partir de quel âge&nbsp;?</summary><p>Le jeu est réservé aux personnes de 15 ans et plus. On ne mise et on ne gagne pas d’argent. Tu peux signaler un comportement abusif. <a href="support.html">Consulter l’aide</a></p></details>
+  </div>
+</section>
+<section id="telecharger">
+  <img loading="lazy" width="100" height="100" alt="" src="jeu/icone-200.png">
+  <div><h2>ENTAME Tarot</h2><p>Tarot français sur iPhone et iPad.<br>Gratuit au lancement, sans publicité ni achat intégré.</p></div>
+  <p class="soon">Bientôt sur iPhone.</p>
+</section>
 </main>
-<footer class="site-foot"><nav aria-label="Informations"><a href="support.html">Support</a><a href="conditions.html">Conditions d’utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="mentions-legales.html">Mentions légales</a></nav><p>ENTAME : Jeu de Tarot, édité par R3mber Labs. Bientôt sur iPhone.</p><p>Contact : <a href="mailto:contact@r3mberlabs.com">contact@r3mberlabs.com</a> · Assistance : <a href="mailto:support@r3mberlabs.com">support@r3mberlabs.com</a></p><p>Police Outfit, licence SIL Open Font License 1.1 (<a href="assets/fonts/OFL.txt">texte de la licence</a>).</p></footer>
-</body>
-</html>
+<footer>
+  <a href="https://r3mberlabs.com/"><img src="jeu/studio.svg" loading="lazy" width="124" height="39" alt="Le studio r3mber"></a>
+  <nav aria-label="Informations sur ENTAME Tarot">
+    <a href="support.html">Assistance</a>
+    <a href="conditions.html">Conditions d’utilisation</a>
+    <a href="confidentialite.html">Confidentialité</a>
+    <a href="mentions-legales.html">Mentions légales</a>
+    <a href="versions/index.html">Versions</a>
+    <a href="#haut">Haut de page</a>
+  </nav>
+  <p>ENTAME Tarot, édité par R3mber Labs. Bientôt sur iPhone.<br>
+  <a href="mailto:contact@r3mberlabs.com">contact@r3mberlabs.com</a> · <a href="mailto:support@r3mberlabs.com">support@r3mberlabs.com</a></p>
+  <p>Images de campagne et visuels du jeu © ENTAME. Écrans issus de la version de test. Certains éléments sont agrandis sur les affiches.</p>
+</footer>
+<dialog aria-label="Visuels d’ENTAME Tarot" id="zoom">
+  <form method="dialog"><button autofocus>Fermer</button></form>
+  <div><button class="step prev" aria-label="Visuel précédent"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  <img id="large" loading="lazy" src="jeu/ecran-1-360.webp" alt="" width="1320" height="2868">
+  <button class="step next" aria-label="Visuel suivant"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+  <p aria-live="polite"></p>
+  <button id="poster" class="line">Voir l’affiche</button>
+</dialog>
+</body></html>
