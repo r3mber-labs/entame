@@ -120,7 +120,7 @@ const decks=[['pochoir','Pochoir'],['epure-clair','Épuré clair'],['epure-sombr
 let current=0;
 function describe(){
   const back=king.classList.contains('back');
-  $('#deck').textContent=decks[current][1]+' · '+(back?'Dos':'Roi de pique');
+  $('#deck').textContent=decks[current][1]+', '+(back?'Dos':'Roi de pique');
   flip.textContent=back?'Voir le roi':'Retourner la carte';
   king.setAttribute('aria-label',flip.textContent);
 }
@@ -148,14 +148,14 @@ swipe(king,switchDeck);
 const zoom=$('#zoom'), large=$('#large'), shots=[...document.querySelectorAll('.strip a')];
 let index=0, poster=false, focusShot=0, fromFan=false;
 const toggle=$('#poster'), gallery=$('#ecrans'), strip=$('.strip');
-const posterAlts=['Le Tarot moderne · le 17 d’atout','À 3, 4 ou 5 joueurs · Fou rire','Retrouvez vos amis · table à cinq','Jouez. Progressez. · victoire, niveau 9','Un Tarot à votre image · quatre collections'];
+const posterAlts=['Le Tarot moderne, le 17 d’atout','À 3, 4 ou 5 joueurs, Fou rire','Retrouvez vos amis, table à cinq','Jouez. Progressez. Victoire, niveau 9','Un Tarot à votre image, quatre collections'];
 function show(delta){
   index=(index+delta+shots.length)%shots.length;
   const target=shots[index];
   large.src=poster?'jeu/'+(index+1)+'.png':target.href;
-  large.alt=poster?'Affiche · '+posterAlts[index]:target.firstElementChild.alt;
+  large.alt=poster?'Affiche : '+posterAlts[index]:target.firstElementChild.alt;
   toggle.textContent=poster?'Voir l’écran de jeu':'Voir l’affiche';
-  $('#zoom p').textContent=(index+1)+' / '+shots.length+' · '+large.alt;
+  $('#zoom p').textContent=(index+1)+' / '+shots.length+', '+large.alt;
 }
 function openShot(n,fromGallery=false){
   fromFan=fromGallery;
