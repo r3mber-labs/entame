@@ -12,6 +12,7 @@
 
 - [Accueil](https://tarot.r3mberlabs.com/): présentation du jeu, des modes et des règles.
 - [Assistance](https://tarot.r3mberlabs.com/support.html): aide, notifications, suppression des données et contact du support.
+- [ENTAME Tarot sur l’App Store](https://apps.apple.com/fr/app/id6837186193): fiche de téléchargement pour iPhone et iPad.
 
 ## Informations légales
 
