@@ -269,3 +269,28 @@ dialog .step:hover{color:var(--ink);background:var(--yellow)}
  dialog p{margin:0;padding:0 1em}
 }
 @media(min-width:1024px){.opening{justify-content:space-between;gap:3vw}}
+#affiche{background:var(--ink);color:var(--paper);min-height:0}
+#affiche .question em{color:var(--yellow)}
+.opening .action{background:var(--yellow);color:var(--ink)}
+.opening .action:hover{background:var(--paper)}
+.opening .action:focus-visible,header .pill:focus-visible{outline-color:var(--yellow);outline-offset:4px}
+.proof{border-radius:clamp(9px,1.25vw,19px);overflow:hidden}
+#amis{background:var(--yellow);color:var(--ink)}
+.pair h2,.pair .line{color:inherit}
+#ecrans.curated{background:var(--paper);color:var(--ink)}
+#ecrans.curated em,.editor .line{color:var(--blue)}
+#ecrans .step:hover{background:var(--ink);color:var(--yellow)}
+.curated .strip a:focus-visible{outline-color:var(--blue)}
+#regles{background:linear-gradient(var(--ink),var(--ink)) top center/calc(100% - 2*var(--edge)) 1px no-repeat var(--paper)}
+@media(min-width:701px){
+ #affiche{grid-template-columns:1fr 1fr;grid-template-rows:auto auto}
+ .affiche-art{grid-column:1/-1;height:clamp(38vw,calc(100svh - var(--nav)),56.28vw);overflow:hidden}
+ h1,h1 img{height:100%}
+ h1 img{object-fit:cover}
+ .opening{grid-column:1;grid-row:2;flex-direction:column;align-items:flex-start;justify-content:center;gap:1.6em;padding:6vw 2vw 6vw var(--edge);min-height:0}
+ #affiche .question{font-size:clamp(48px,5.6vw,112px);margin:0}
+ #affiche .question br{display:inline}
+ #affiche .question em{margin-left:0}
+ .formats{font-size:inherit;max-width:26ch}
+ .proof{grid-column:2;grid-row:2;align-self:center;justify-self:center;height:min(82svh,62vw);aspect-ratio:1320/2868;margin:5vw 0}
+}
