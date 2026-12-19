@@ -1,0 +1,53 @@
+
+.guide .lead { font-size: 1.12em; line-height: 1.5 }
+.guide .maj { margin-bottom: 1.6rem }
+.toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.4rem;
+  margin: 1.2rem 0 0;
+  padding: .4rem 0;
+  list-style: none;
+  border-block: 1px solid var(--rule);
+  font-weight: 700;
+}
+.toc li, .toc li + li { margin: 0; padding: 0 }
+.toc a { display: inline-flex; align-items: center; min-height: 44px }
+h2[id] { scroll-margin-top: 1.5rem }
+figure { margin: 1.8rem 0 }
+figcaption {
+  max-width: 34ch;
+  margin-top: .8rem;
+  color: var(--muted);
+  font-size: .9375rem;
+  line-height: 1.45;
+}
+.cards { display: flex; gap: clamp(.6rem, 2.5vw, 1.1rem) }
+.cards img {
+  width: min(6.5rem, 29%);
+  border-radius: 6.66% / 4.62%;
+  box-shadow: 0 .15rem .7rem #08080540;
+}
+.shot img { width: min(15rem, 62%); outline: 1px solid var(--rule) }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 2px }
+.duo img { width: 100% }
+.wide { overflow-x: auto; margin-bottom: 1.2rem }
+.wide table { table-layout: auto }
+.wide th { overflow-wrap: normal }
+.short { width: auto; table-layout: auto; margin-bottom: 1.2rem }
+.short th, .short td { padding-right: 1.6rem }
+th.n, td.n { text-align: right; font-variant-numeric: tabular-nums }
+td.n { white-space: nowrap }
+tbody th { font-weight: 650; border-bottom-color: var(--rule) }
+@media (max-width: 40rem) {
+  .wide table { font-size: .86em }
+  .wide th.n, .wide td.n { padding-left: .5em }
+}
+.next { margin-top: 2rem; font-weight: 650 }
+.src {
+  margin-top: 2.4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: .9375rem;
+}

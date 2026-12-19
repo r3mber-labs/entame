@@ -13,6 +13,14 @@
 - [Accueil](https://tarot.r3mberlabs.com/): présentation du jeu, des modes et des règles.
 - [Assistance](https://tarot.r3mberlabs.com/support.html): aide, notifications, suppression des données et contact du support.
 - [ENTAME Tarot sur l’App Store](https://apps.apple.com/fr/app/id6837186193): fiche de téléchargement pour iPhone et iPad.
+- [Studio r3mber](https://r3mberlabs.com/)
+
+## Guides
+
+- [Jouer au tarot entre amis en ligne quand on est deux](https://tarot.r3mberlabs.com/tarot-entre-amis.html): créer une table privée à quatre, la rejoindre avec le code à six chiffres, rôle des deux joueurs virtuels.
+- [Règles du tarot français à 3, 4 et 5 joueurs](https://tarot.r3mberlabs.com/regles-du-tarot.html): les trois bouts, le chien, les contrats, l’obligation de fournir et de monter à l’atout, les formats.
+- [Comment compter les points au tarot ?](https://tarot.r3mberlabs.com/points-tarot.html): valeur des cartes, seuils selon les bouts, calcul de la marque, primes et partage à 3, 4 et 5.
+- [Tous les guides](https://tarot.r3mberlabs.com/guides.html)
 
 ## Informations légales
 
