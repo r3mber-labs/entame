@@ -19,7 +19,10 @@
 
 - [Jouer au tarot entre amis en ligne quand on est deux](https://tarot.r3mberlabs.com/tarot-entre-amis.html): créer une table privée à quatre, la rejoindre avec le code à six chiffres, rôle des deux joueurs virtuels.
 - [Règles du tarot français à 3, 4 et 5 joueurs](https://tarot.r3mberlabs.com/regles-du-tarot.html): les trois bouts, le chien, les contrats, l’obligation de fournir et de monter à l’atout, les formats.
+- [Tarot à cinq : l’appel au roi et le partenaire caché](https://tarot.r3mberlabs.com/tarot-a-cinq.html): choix du roi, première carte, roi au chien, partage du score, jeu avec un mort.
 - [Comment compter les points au tarot ?](https://tarot.r3mberlabs.com/points-tarot.html): valeur des cartes, seuils selon les bouts, calcul de la marque, primes et partage à 3, 4 et 5.
+- [Calculateur de score au tarot](https://tarot.r3mberlabs.com/calculateur-score-tarot.html): marque du preneur, du partenaire et de chaque défenseur à 3, 4 ou 5, Petit au bout, poignées et chelem compris, barème de la Fédération française de tarot.
+- [La distribution est-elle truquée au tarot en ligne ?](https://tarot.r3mberlabs.com/distribution-cartes-tarot.html): mélange des cartes dans ENTAME Tarot, vérification sur trois millions de donnes, probabilités des mains à 3, 4 et 5.
 - [Tous les guides](https://tarot.r3mberlabs.com/guides.html)
 
 ## Informations légales
