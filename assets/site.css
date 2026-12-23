@@ -210,9 +210,14 @@ th { border-bottom-color: var(--text) }
   }
   main > nav a, .site-foot nav a { width: fit-content }
   .site-head { padding-block: .65rem }
-  .site-nav .pill { width: 100% }
   .site-nav { justify-content: flex-end }
+  .site-nav .pill { min-height: 44px; padding: .5em .4em }
+  .site-head:has(.pill[href$="#telecharger"]) { column-gap: .5rem }
+  .site-head:has(.pill[href$="#telecharger"]) .wm svg { width: clamp(5.25rem, 26.7vw, 6.5rem) }
+  .site-nav:has(.pill[href$="#telecharger"]) { column-gap: clamp(.25rem, 4vw - .55rem, 1rem); font-size: .875rem }
+  .site-nav:has(.pill[href$="#telecharger"]) a { justify-content: center }
 }
+@media (max-width: 22rem) { .site-head:has(.pill[href$="#telecharger"]) + main .maj { font-size: .85rem } }
 @media (max-height: 20rem) {
   main > nav { position: static }
 }
