@@ -23,6 +23,12 @@
 - [Comment compter les points au tarot ?](https://tarot.r3mberlabs.com/points-tarot.html): valeur des cartes, seuils selon les bouts, calcul de la marque, primes et partage à 3, 4 et 5.
 - [Calculateur de score au tarot](https://tarot.r3mberlabs.com/calculateur-score-tarot.html): marque du preneur, du partenaire et de chaque défenseur à 3, 4 ou 5, Petit au bout, poignées et chelem compris, barème de la Fédération française de tarot.
 - [La distribution est-elle truquée au tarot en ligne ?](https://tarot.r3mberlabs.com/distribution-cartes-tarot.html): mélange des cartes dans ENTAME Tarot, vérification sur trois millions de donnes, probabilités des mains à 3, 4 et 5.
+- [Quand prendre au tarot ? Trois mains, trois réponses](https://tarot.r3mberlabs.com/quand-prendre-au-tarot.html): trois mains à quatre joueurs avec un avis pour chacune, points en main et objectif, chances de trouver un bout au chien.
+- [L’écart au tarot : quelles cartes mettre de côté ?](https://tarot.r3mberlabs.com/ecart-tarot.html): comparaison de deux écarts sur une main de 24 cartes, couleur vidée, dame sans roi, cartes interdites.
+- [L’entame au tarot : quelle carte jouer en premier ?](https://tarot.r3mberlabs.com/entame-tarot.html): qui joue la première carte, code de signalisation en défense, entame du preneur, chances que le roi et la dame passent.
+- [Le Petit au bout : le mener ou le chasser](https://tarot.r3mberlabs.com/petit-au-bout-tarot.html): prime de 10 points et coefficients, exemple chiffré, protéger le Petit, nombre de tours d’atout pour le faire tomber.
+- [Tarot à trois : 24 cartes en main, deux adversaires](https://tarot.r3mberlabs.com/tarot-a-trois.html): distribution, chien, poignées et marque à trois joueurs, différences de jeu avec le tarot à quatre.
+- [Lexique du tarot : les mots qu’on entend à la table](https://tarot.r3mberlabs.com/lexique-tarot.html): 39 termes du tarot français définis en une ou deux phrases, avec un exemple de table.
 - [Tous les guides](https://tarot.r3mberlabs.com/guides.html)
 
 ## Informations légales

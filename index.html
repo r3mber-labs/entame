@@ -21,188 +21,265 @@
 <meta property="og:image" content="https://tarot.r3mberlabs.com/assets/img/partage-1200x630.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ENTAME Tarot et une table de tarot à quatre dans l’application.">
+<meta property="og:image:alt" content="ENTAME en grandes lettres jaunes sur une table de tarot, entre quatre mains.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/icon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="preload" href="jeu/ArchivoBlack-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="jeu/table.css">
+<link rel="stylesheet" href="jeu/accueil.css">
 <script defer src="jeu/gsap.min.js"></script>
-<script defer src="jeu/table.js"></script>
+<script defer src="jeu/accueil.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "url": "https://tarot.r3mberlabs.com/", "@type": "MobileApplication", "@id": "https://tarot.r3mberlabs.com/#app", "name": "ENTAME Tarot", "operatingSystem": "iOS, iPadOS", "applicationCategory": "GameApplication", "inLanguage": "fr", "image": "https://tarot.r3mberlabs.com/jeu/icone-200.png", "author": {"@type": "Organization", "name": "r3mber", "url": "https://r3mberlabs.com/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ENTAME Tarot", "url": "https://tarot.r3mberlabs.com/", "inLanguage": "fr"}</script>
 </head>
 <body id="haut">
-<a href="#affiche" class="skip">Aller au contenu</a>
-<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19M12 3l9 9-9 9" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
+<a href="#jeu" class="skip">Aller au contenu</a>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="fleche" viewBox="0 0 24 24"><path d="M2 12h19M12 3l9 9-9 9" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
 <header>
-  <a class="brand" href="#haut"><img src="jeu/icone-88.png" width="44" height="44" alt="Accueil"> <span>ENTAME Tarot <span>sur iPhone et iPad</span></span></a>
+  <a class="marque" href="#haut"><img src="jeu/icone-88.png" width="40" height="40" alt=""> <span>ENTAME Tarot</span></a>
   <nav aria-label="Navigation principale">
-    <a class="wide" href="#ecrans">Le jeu</a>
-    <a href="#main">La donne</a>
-    <a class="wide" href="#regles">Les règles</a>
+    <a class="large" href="#amis">Entre amis</a>
+    <a href="guides.html">Guides</a>
     <a href="support.html">Aide</a>
     <a class="pill" aria-label="Télécharger ENTAME Tarot" href="https://apps.apple.com/fr/app/id6837186193" rel="noopener noreferrer">Télécharger</a>
   </nav>
 </header>
 <main>
-<section id="affiche" aria-labelledby="titre" data-enter>
-  <div class="affiche-art"><h1 id="titre"><img src="jeu/geste.webp" srcset="jeu/geste-m.webp 800w, jeu/geste-l.webp 1160w, jeu/geste.webp 1672w" sizes="100vw" width="1672" height="941" alt="ENTAME Tarot, jeu de tarot français sur iPhone et iPad" fetchpriority="high"></h1>
-
+<section id="affiche" aria-labelledby="titre">
+  <h1 id="titre" class="lu">ENTAME Tarot, jeu de tarot français sur iPhone et iPad</h1>
+  <div id="cadre">
+    <div id="scene" aria-hidden="true">
+      <img class="fond" src="jeu/table-1672.webp" srcset="jeu/table-800.webp 800w, jeu/table-1160.webp 1160w, jeu/table-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="" fetchpriority="high">
+      <img class="c" src="jeu/carte-21.webp" alt="" style="left:37.022%;top:23.379%;width:13.098%">
+      <img class="c" src="jeu/carte-14.webp" alt="" style="left:32.775%;top:40.914%;width:15.132%">
+      <img class="c" src="jeu/carte-1.webp" alt="" style="left:51.495%;top:32.944%;width:12.5%">
+      <svg class="o" style="left:1.136%;top:31.031%;width:12.590%" viewBox="0 0 128.2 256"><path d="M0 0L126.1 0L126.1 47.6L60.9 47.6L60.9 90.1L124.2 90.1L124.2 143.2L60.9 143.2L60.9 202.6L128.2 202.6L128.2 256L0 256Z"/></svg>
+      <svg class="o" style="left:14.875%;top:31.031%;width:15.742%" viewBox="0 0 160.3 256"><path d="M0 0L61.1 0L106.7 126.6L106.7 0L160.3 0L160.3 256L102.4 256L53.3 122.3L53.3 256L0 256Z"/></svg>
+      <svg class="o" style="left:31.462%;top:31.031%;width:14.318%" viewBox="0 0 145.8 256"><path d="M0 0L145.8 0L145.8 51.8L100 51.8L100 256L39.4 256L39.4 51.8L0 51.8Z"/></svg>
+      <svg class="o" style="left:43.542%;top:31.031%;width:19.455%" viewBox="0 0 198.1 256"><path d="M57.2 0L144.6 0L198.1 256L138.9 256L125.9 198.6L70.6 198.6L57.3 256L0 256ZM100.1 48.8L84.9 145.1L114.7 145.1Z"/></svg>
+      <svg class="o" style="left:63.625%;top:31.031%;width:22.136%" viewBox="0 0 225.4 256"><path d="M0 0L88.8 0L113.1 145.6L137.9 0L225.4 0L225.4 256L167.5 256L167.5 90.3L134.9 256L89 256L55.1 87.5L55.1 256L0 256Z"/></svg>
+      <svg class="o" style="left:86.752%;top:31.031%;width:12.590%" viewBox="0 0 128.2 256"><path d="M0 0L126.1 0L126.1 47.6L60.9 47.6L60.9 90.1L124.2 90.1L124.2 143.2L60.9 143.2L60.9 202.6L128.2 202.6L128.2 256L0 256Z"/></svg>
+      <svg class="l" style="left:1.136%;top:31.031%;width:12.590%" viewBox="0 0 128.2 256"><path fill-rule="evenodd" d="M0 0L126.1 0L126.1 47.6L60.9 47.6L60.9 90.1L124.2 90.1L124.2 143.2L60.9 143.2L60.9 202.6L128.2 202.6L128.2 256L0 256Z"/></svg>
+      <svg class="l" style="left:14.875%;top:31.031%;width:15.742%" viewBox="0 0 160.3 256"><path fill-rule="evenodd" d="M0 0L61.1 0L106.7 126.6L106.7 0L160.3 0L160.3 256L102.4 256L53.3 122.3L53.3 256L0 256Z"/></svg>
+      <svg class="l" style="left:31.462%;top:31.031%;width:14.318%" viewBox="0 0 145.8 256"><path fill-rule="evenodd" d="M0 0L145.8 0L145.8 51.8L100 51.8L100 256L39.4 256L39.4 51.8L0 51.8Z"/></svg>
+      <svg class="l" style="left:43.542%;top:31.031%;width:19.455%" viewBox="0 0 198.1 256"><path fill-rule="evenodd" d="M57.2 0L144.6 0L198.1 256L138.9 256L125.9 198.6L70.6 198.6L57.3 256L0 256ZM100.1 48.8L84.9 145.1L114.7 145.1Z"/></svg>
+      <svg class="l" style="left:63.625%;top:31.031%;width:22.136%" viewBox="0 0 225.4 256"><path fill-rule="evenodd" d="M0 0L88.8 0L113.1 145.6L137.9 0L225.4 0L225.4 256L167.5 256L167.5 90.3L134.9 256L89 256L55.1 87.5L55.1 256L0 256Z"/></svg>
+      <svg class="l" style="left:86.752%;top:31.031%;width:12.590%" viewBox="0 0 128.2 256"><path fill-rule="evenodd" d="M0 0L126.1 0L126.1 47.6L60.9 47.6L60.9 90.1L124.2 90.1L124.2 143.2L60.9 143.2L60.9 202.6L128.2 202.6L128.2 256L0 256Z"/></svg>
+      <img class="p" src="jeu/pouce-gauche.webp" alt="" style="left:20.933%;top:65.569%;width:10.167%">
+      <img class="p" src="jeu/pouce-droit.webp" alt="" style="left:71.471%;top:69.607%;width:9.868%">
+    </div>
+    <button type="button" id="son" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z M16 9q3 3 0 6 M19 6q6 6 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path class="muet" d="M3 3l18 18" stroke="currentColor" stroke-width="2"/></svg><span>Avec le son</span></button>
   </div>
-  <div class="opening">
-    <p class="question">On est deux.<br><em>On joue à quatre&nbsp;?</em></p>
-    <p class="formats"><strong>À 3, 4 ou 5 joueurs</strong>En solo hors connexion, en ligne ou entre amis sur une table privée.</p>
-    <a class="action" href="#amis">Entre amis <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
-  </div>
-  <a class="proof" href="jeu/ecran-1-1320.webp" data-slide="0" aria-label="Agrandir la table à quatre">
-    <img src="jeu/ecran-1-360.webp" srcset="jeu/ecran-1-360.webp 360w, jeu/ecran-1-480.webp 480w, jeu/ecran-1-720.webp 720w, jeu/ecran-1-1320.webp 1320w" sizes="(max-width:700px) 44vw, 30vw" width="1320" height="2868" alt="Table à quatre. Le 17 d’atout vient d’être joué.">
-    <span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 14v7h7m11-11V3h-7M3 21 21 3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
-  </a>
+  <script>
+  // La main du haut distribue le nom sur la table. Ici, avant la première image, pour ne pas montrer les lettres deux fois.
+  (function(){
+    var s=document.getElementById('scene'),calme=matchMedia('(prefers-reduced-motion: reduce)');
+    var l=[].slice.call(s.querySelectorAll('.l')),o=[].slice.call(s.querySelectorAll('.o')),c=[].slice.call(s.querySelectorAll('.c')),p=[].slice.call(s.querySelectorAll('.p')),f=s.querySelector('.fond');
+    var qui=[2,2,3],tours=[-96,74,-58,66,-84,40];
+    if(!s.animate)return;
+    function secousse(t,q){
+      s.animate([{transform:'none'},{transform:'translate('+(-.05*q)+'%,'+.3*q+'%) scale('+(1+.002*q)+')',offset:.22},{transform:'translate('+.03*q+'%,'+(-.1*q)+'%)',offset:.55},{transform:'none'}],{delay:t,duration:260,easing:'ease-out',composite:'add'});
+      c.forEach(function(e,i){e.animate([{transform:'none'},{transform:'translateY('+(-1.6*q)+'%) rotate('+(i%2?-.5:.5)*q+'deg)',offset:.3},{transform:'none'}],{delay:t,duration:240,easing:'ease-out',composite:'add'})});
+    }
+    // Une carte jetée : elle quitte la main petite et de travers, passe au plus près de l'œil, puis tombe à plat.
+    function jeter(e,ombre,t,tour,haut,duree){
+      var b=s.getBoundingClientRect(),r={x:e.offsetLeft||parseFloat(e.style.left)/100*b.width,y:parseFloat(e.style.top)/100*b.height,w:parseFloat(e.style.width)/100*b.width};
+      var h=e.tagName==='IMG'?r.w*1.2:.4474*b.height,dx=.6*b.width-(r.x+r.w/2),dy=.235*b.height-(r.y+h/2);
+      var v=function(a,z,g,i){return 'translate3d('+dx*a+'px,'+(dy*a-(z-1)*b.height*.1)+'px,0) rotateX('+i+'deg) rotate('+g+'deg) scale('+z+')'};
+      var k=[{transform:v(1,.13,tour,0),opacity:0,easing:'cubic-bezier(.3,.5,.5,1)'},{transform:v(.86,.3,tour*.8,24),opacity:1,offset:.13,easing:'cubic-bezier(.16,.7,.35,1)'},{transform:v(.04,haut,tour*.06,14),opacity:1,offset:.72,easing:'cubic-bezier(.55,0,.95,.45)'},{transform:v(0,1,0,0),opacity:1}];
+      e.animate(k,{delay:t,duration:duree,fill:'backwards'});
+      if(ombre)ombre.animate([{opacity:0,transform:v(1,.13,tour,0)},{opacity:.2,transform:'translate3d('+dx*.5+'px,'+(dy*.4+b.height*.2)+'px,0) scale(.9)',offset:.4},{opacity:.3,transform:'translate3d('+b.width*.012+'px,'+b.height*.075+'px,0) scale(1.04)',offset:.72,easing:'cubic-bezier(.55,0,.95,.45)'},{opacity:.55,transform:'none'}],{delay:t,duration:duree,fill:'backwards'});
+      return t+duree;
+    }
+    var enCours=0;
+    var arreter=function(){[].concat(l,o,c,p,s).forEach(function(e){e.getAnimations().forEach(function(a){if(!(window.CSSTransition&&a instanceof CSSTransition))a.cancel()})})};
+    // Avant de redonner, les lettres repartent dans la main. Renvoie la durée du geste.
+    window.ramasser=function(){
+      if(calme.matches)return 0;
+      arreter(); enCours=performance.now()+520;
+      var b=s.getBoundingClientRect();
+      [].concat(l,o,c).forEach(function(e,i){
+        var g=e.getBoundingClientRect(),dx=b.left+.6*b.width-(g.left+g.width/2),dy=b.top+.235*b.height-(g.top+g.height/2),k=e.tagName==='IMG'?2:i%6;
+        e.animate([{transform:'none',easing:'cubic-bezier(.5,0,.8,.4)'},{transform:'translate('+dx+'px,'+dy+'px) rotate('+tours[k]*.7+'deg) scale(.13)',opacity:e.classList.contains('o')?0:1,offset:.94},{transform:'translate('+dx+'px,'+dy+'px) scale(.1)',opacity:0}],{delay:(5-k)*26,duration:350,fill:'both'});
+      });
+      p.forEach(function(e){e.animate([{opacity:0},{opacity:0}],{duration:1,fill:'forwards'})});
+      return 520;
+    };
+    window.distribuer=function(quand){
+      if(calme.matches)return [];
+      arreter();
+      var t=quand||0,fins=[];
+      l.forEach(function(e,i){
+        var der=i===5,duree=der?760:600,d=t+i*118+(der?90:0);
+        c.forEach(function(x,j){if(qui[j]===i)jeter(x,null,d-30,-tours[i],1.1,duree-20)});
+        var fin=jeter(e,o[i],d,tours[i],der?1.24:1.17,duree); fins.push(fin); secousse(fin-8,der?3.2:1);
+        // Les pouces reviennent sur la lettre une fois qu'elle est posée.
+        if(i===1||i===4)p[i>>2].animate([{opacity:0},{opacity:0,offset:.93},{opacity:1}],{duration:fin,fill:'backwards'});
+        if(der)l.forEach(function(v,m){if(m<5)v.animate([{transform:'none'},{transform:'translateY(-1.1%) rotate('+(m%2?.45:-.45)+'deg)',offset:.32},{transform:'none'}],{delay:fin+(5-m)*14,duration:250,easing:'ease-out',composite:'add'})});
+      });
+      enCours=performance.now()+fins[5]+260;
+      return fins;
+    };
+    // Prendre une lettre et la reposer d'un coup sec.
+    window.claquer=function(i){
+      if(calme.matches||performance.now()<enCours)return -1;
+      if(l[i].getAnimations().some(function(a){return a.id==='claque'}))return -1;
+      var g=(i%2?1:-1)*(3+i%3),k=[{transform:'none',easing:'cubic-bezier(.2,.8,.3,1)'},{transform:'translateY(-7%) rotateX(12deg) rotate('+g+'deg) scale(1.16)',offset:.55,easing:'cubic-bezier(.55,0,.95,.45)'},{transform:'none'}];
+      l[i].animate(k,{duration:380,id:'claque'}); o[i].animate([{transform:'none',opacity:.55},{transform:'translate(5%,16%) scale(1.05)',opacity:.3,offset:.55,easing:'cubic-bezier(.55,0,.95,.45)'},{transform:'none',opacity:.55}],{duration:380});
+      secousse(372,1.8); [i-1,i+1].forEach(function(n){l[n]&&l[n].animate([{transform:'none'},{transform:'translateY(-1.4%) rotate('+(n<i?-.7:.7)+'deg)',offset:.3},{transform:'none'}],{delay:376,duration:240,easing:'ease-out',composite:'add'})});
+      return 372;
+    };
+    if(calme.matches)return;
+    s.classList.add('attente');
+    var parti=0,go=function(){if(parti++)return;requestAnimationFrame(function(){s.classList.remove('attente');window.distribuer(260)})};
+    (f.decode?f.decode():Promise.resolve()).then(go,go); setTimeout(go,1500);
+  })();
+  </script>
 </section>
-<section id="amis">
-  <div class="looks">
-    <img width="1672" height="941" loading="lazy" src="jeu/champ.webp" srcset="jeu/champ-m.webp 800w, jeu/champ.webp 1672w" sizes="50vw" alt="Un joueur retient son sourire et regarde à droite.">
-    <img width="1672" height="941" loading="lazy" src="jeu/contrechamp.webp" srcset="jeu/contrechamp-m.webp 800w, jeu/contrechamp.webp 1672w" sizes="50vw" alt="Sa partenaire de table lui rend son regard.">
 
+<section id="jeu">
+  <div class="dit">
+    <h2>Ton roi vient de se faire couper.</h2>
+    <p>ENTAME Tarot, c’est le tarot français sur iPhone et iPad, à 3, 4 ou 5 joueurs. Un roi coupé, ça arrive à tout le monde, et la donne continue.</p>
+    <dl class="modes">
+      <dt>En solo</dt><dd>Ça marche sans réseau, et tu choisis le nombre de joueurs.</dd>
+      <dt>En ligne</dt><dd>Compte cinq minutes par donne.</dd>
+      <dt>Entre amis</dt><dd>À deux comme à cinq, avec un code à six chiffres.</dd>
+    </dl>
+    <a class="badge" href="https://apps.apple.com/fr/app/id6837186193" rel="noopener noreferrer"><img src="assets/img/badge-app-store-fr.svg" width="152" height="48" loading="lazy" alt="Télécharger ENTAME Tarot dans l’App Store"></a>
+    <p class="petit">Sans publicité ni achat intégré.</p>
   </div>
-  <div class="pair">
-    <h2>Tu as<br>le code&#8239;?</h2>
+  <div class="film">
+    <video id="film" muted playsinline preload="none" width="664" height="1440" poster="jeu/film.webp" aria-label="Le jeu en dix-huit secondes : un roi coupé, une nouvelle donne, le 21 qui ramasse le pli, le résultat, une table entre amis et les trois jeux de cartes."><source src="jeu/film.mp4" type="video/mp4"></video>
+    <button type="button" id="lire" hidden>Voir le film</button>
+  </div>
+</section>
+
+<section id="amis" aria-labelledby="amis-titre">
+  <div class="regards">
+    <figure><img width="1672" height="941" loading="lazy" src="jeu/champ.webp" srcset="jeu/champ-m.webp 800w, jeu/champ.webp 1672w" sizes="50vw" alt="Un joueur retient son sourire et regarde à droite."><figcaption>Tu as le code&#8239;?</figcaption></figure>
+    <figure><img width="1672" height="941" loading="lazy" src="jeu/contrechamp.webp" srcset="jeu/contrechamp-m.webp 800w, jeu/contrechamp.webp 1672w" sizes="50vw" alt="Sa partenaire de table lui rend son regard."><figcaption id="code" aria-label="211 401"><span aria-hidden="true"><b>2</b><b>1</b><b>1</b> <b>4</b><b>0</b><b>1</b></span></figcaption></figure>
+  </div>
+  <div class="paire">
+    <h2 id="amis-titre">On est deux.<br><em>On joue à quatre&#8239;?</em></h2>
     <div>
       <p>Dans «&nbsp;Entre amis&nbsp;», ouvre une table à quatre. Envoie le code à six chiffres à ton ami. Dès que vous êtes prêts, deux joueurs virtuels vous rejoignent.</p>
-      <a class="line" href="jeu/ecran-1-1320.webp" data-slide="0">Voir la table à quatre <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      <a class="line" href="tarot-entre-amis.html">Qui crée la table, qui la rejoint&#8239;? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="lien" href="tarot-entre-amis.html">Qui crée la table, qui la rejoint&#8239;? <svg aria-hidden="true"><use href="#fleche"/></svg></a>
     </div>
   </div>
 </section>
-<section id="main">
-  <div class="move">
-    <h2>Où est passé<br><em>le Petit&nbsp;?</em></h2>
-    <p id="story" aria-live="polite">À quatre, tu reçois 18 cartes. Repère le Petit, l’atout numéro 1, entre le 10 et l’Excuse.</p>
-    <div class="controls" hidden>
-      <button class="action" id="play" aria-controls="hand">Jouer le 17</button>
-      <button id="son" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z M16 9q3 3 0 6 M19 6q6 6 0 12" fill="none" stroke="currentColor" stroke-width="1.8"/><path class="mute" d="M3 3l18 18" stroke="currentColor" stroke-width="2"/></svg><span aria-live="polite">Bruits de cartes</span></button>
-    </div>
-    <noscript><p>Une fois le 17 joué, le Petit reste entre le 10 et l’Excuse. Les treize cartes des deux rangées du bas gardent leur place.</p></noscript>
+
+<section id="lampe" aria-labelledby="lampe-titre">
+  <div class="dit">
+    <h2 id="lampe-titre">Où est passé le&nbsp;Petit&#8239;?</h2>
+    <p id="consigne" aria-live="polite">Dix-huit cartes, trois bouts. Trouve le Petit, le 21 et l’Excuse.</p>
+    <p id="compte" hidden><span data-b="1-T">1</span><span data-b="21-T">21</span><span data-b="EX-T">EX</span></p>
+    <button type="button" class="bouton" id="rebattre" hidden>Rebattre les cartes</button>
   </div>
-  <div class="demo">
-    <div id="hand" role="img" aria-label="Main de 18 cartes. Le Petit est en haut, entre le 10 et l’Excuse.">
-        <img loading="lazy" src="jeu/21-T.svg" alt="" width="90" height="130" data-id="21-T" style="--x1:11.79487%;--y1:6.45161%;--r1:-3.6deg;--x2:18.46154%;--y2:6.45161%;--r2:-2.7deg;">
-        <img loading="lazy" src="jeu/17-T.svg" alt="" width="90" height="130" data-id="17-T" style="--x1:25.12821%;--y1:5.48387%;--r1:-1.8deg;--x2:25.64103%;--y2:-46.77419%;--r2:-15deg;">
-        <img loading="lazy" src="jeu/10-T.svg" alt="" width="90" height="130" data-id="10-T" style="--x1:38.46154%;--y1:5.16129%;--r1:0deg;--x2:31.79487%;--y2:5.30466%;--r2:-0.9deg;">
-        <img loading="lazy" src="jeu/1-T.svg" alt="" width="90" height="130" data-id="1-T" style="--x1:51.79487%;--y1:5.48387%;--r1:1.8deg;--x2:45.12821%;--y2:5.30466%;--r2:0.9deg;">
-        <img loading="lazy" src="jeu/EX-T.svg" alt="" width="90" height="130" data-id="EX-T" style="--x1:65.12821%;--y1:6.45161%;--r1:3.6deg;--x2:58.46154%;--y2:6.45161%;--r2:2.7deg;">
-        <img loading="lazy" src="jeu/C-S.svg" alt="" width="90" height="130" data-id="C-S" style="--x1:4.35897%;--y1:30.32258%;--r1:-5.4deg;--x2:4.35897%;--y2:30.32258%;--r2:-5.4deg;">
-        <img loading="lazy" src="jeu/9-S.svg" alt="" width="90" height="130" data-id="9-S" style="--x1:15.7265%;--y1:29.60573%;--r1:-3.6deg;--x2:15.7265%;--y2:29.60573%;--r2:-3.6deg;">
-        <img loading="lazy" src="jeu/6-S.svg" alt="" width="90" height="130" data-id="6-S" style="--x1:27.09402%;--y1:29.17563%;--r1:-1.8deg;--x2:27.09402%;--y2:29.17563%;--r2:-1.8deg;">
-        <img loading="lazy" src="jeu/R-H.svg" alt="" width="90" height="130" data-id="R-H" style="--x1:38.46154%;--y1:29.03226%;--r1:0deg;--x2:38.46154%;--y2:29.03226%;--r2:0deg;">
-        <img loading="lazy" src="jeu/10-H.svg" alt="" width="90" height="130" data-id="10-H" style="--x1:49.82906%;--y1:29.17563%;--r1:1.8deg;--x2:49.82906%;--y2:29.17563%;--r2:1.8deg;">
-        <img loading="lazy" src="jeu/8-H.svg" alt="" width="90" height="130" data-id="8-H" style="--x1:61.19658%;--y1:29.60573%;--r1:3.6deg;--x2:61.19658%;--y2:29.60573%;--r2:3.6deg;">
-        <img loading="lazy" src="jeu/3-H.svg" alt="" width="90" height="130" data-id="3-H" style="--x1:72.5641%;--y1:30.32258%;--r1:5.4deg;--x2:72.5641%;--y2:30.32258%;--r2:5.4deg;">
-        <img loading="lazy" src="jeu/D-D.svg" alt="" width="90" height="130" data-id="D-D" style="--x1:5.12821%;--y1:54.19355%;--r1:-4.5deg;--x2:5.12821%;--y2:54.19355%;--r2:-4.5deg;">
-        <img loading="lazy" src="jeu/7-D.svg" alt="" width="90" height="130" data-id="7-D" style="--x1:18.46154%;--y1:53.36774%;--r1:-2.7deg;--x2:18.46154%;--y2:53.36774%;--r2:-2.7deg;">
-        <img loading="lazy" src="jeu/1-D.svg" alt="" width="90" height="130" data-id="1-D" style="--x1:31.79487%;--y1:52.95484%;--r1:-0.9deg;--x2:31.79487%;--y2:52.95484%;--r2:-0.9deg;">
-        <img loading="lazy" src="jeu/V-C.svg" alt="" width="90" height="130" data-id="V-C" style="--x1:45.12821%;--y1:52.95484%;--r1:0.9deg;--x2:45.12821%;--y2:52.95484%;--r2:0.9deg;">
-        <img loading="lazy" src="jeu/6-C.svg" alt="" width="90" height="130" data-id="6-C" style="--x1:58.46154%;--y1:53.36774%;--r1:2.7deg;--x2:58.46154%;--y2:53.36774%;--r2:2.7deg;">
-        <img loading="lazy" src="jeu/2-C.svg" alt="" width="90" height="130" data-id="2-C" style="--x1:71.79487%;--y1:54.19355%;--r1:4.5deg;--x2:71.79487%;--y2:54.19355%;--r2:4.5deg;">
+  <div id="tapis">
+    <div id="main18">
+      <button type="button" data-c="7-H" style="--dx:-13%;--dy:-8%;--r:-7.0deg"><img src="jeu/cartes/signature-7-H.svg" width="90" height="130" alt="Le 7 de cœur" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="21-T" style="--dx:-9%;--dy:2%;--r:-6.9deg"><img src="jeu/cartes/signature-21-T.svg" width="90" height="130" alt="Le 21" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="R-H" style="--dx:-8%;--dy:4%;--r:-13.3deg"><img src="jeu/cartes/signature-R-H.svg" width="90" height="130" alt="Roi de cœur" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="EX-T" style="--dx:-7%;--dy:-10%;--r:-10.6deg"><img src="jeu/cartes/signature-EX-T.svg" width="90" height="130" alt="L’Excuse" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="C-D" style="--dx:1%;--dy:4%;--r:-0.6deg"><img src="jeu/cartes/signature-C-D.svg" width="90" height="130" alt="Cavalier de carreau" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="1-T" style="--dx:-3%;--dy:13%;--r:4.4deg"><img src="jeu/cartes/signature-1-T.svg" width="90" height="130" alt="Le Petit" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="9-T" style="--dx:6%;--dy:3%;--r:2.0deg"><img src="jeu/cartes/signature-9-T.svg" width="90" height="130" alt="Le 9 d’atout" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="5-C" style="--dx:-6%;--dy:-7%;--r:-8.3deg"><img src="jeu/cartes/signature-5-C.svg" width="90" height="130" alt="Le 5 de trèfle" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="D-H" style="--dx:-3%;--dy:-12%;--r:-1.8deg"><img src="jeu/cartes/signature-D-H.svg" width="90" height="130" alt="Dame de cœur" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="10-D" style="--dx:-5%;--dy:6%;--r:3.8deg"><img src="jeu/cartes/signature-10-D.svg" width="90" height="130" alt="Le 10 de carreau" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="3-C" style="--dx:-3%;--dy:10%;--r:14.2deg"><img src="jeu/cartes/signature-3-C.svg" width="90" height="130" alt="Le 3 de trèfle" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="V-S" style="--dx:-9%;--dy:4%;--r:5.6deg"><img src="jeu/cartes/signature-V-S.svg" width="90" height="130" alt="Valet de pique" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="14-T" style="--dx:-7%;--dy:12%;--r:14.9deg"><img src="jeu/cartes/signature-14-T.svg" width="90" height="130" alt="Le 14 d’atout" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="4-D" style="--dx:3%;--dy:-2%;--r:12.7deg"><img src="jeu/cartes/signature-4-D.svg" width="90" height="130" alt="Le 4 de carreau" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="2-S" style="--dx:-12%;--dy:-10%;--r:5.1deg"><img src="jeu/cartes/signature-2-S.svg" width="90" height="130" alt="Le 2 de pique" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="8-S" style="--dx:11%;--dy:1%;--r:14.6deg"><img src="jeu/cartes/signature-8-S.svg" width="90" height="130" alt="Le 8 de pique" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="6-T" style="--dx:9%;--dy:-7%;--r:-4.5deg"><img src="jeu/cartes/signature-6-T.svg" width="90" height="130" alt="Le 6 d’atout" loading="lazy" draggable="false"></button>
+      <button type="button" data-c="R-C" style="--dx:-2%;--dy:-1%;--r:-7.9deg"><img src="jeu/cartes/signature-R-C.svg" width="90" height="130" alt="Roi de trèfle" loading="lazy" draggable="false"></button>
     </div>
-    <small><span id="hint" hidden>Touche le 17 ou glisse-le vers le haut.</span> <span>Donne reconstituée, Pochoir</span></small>
+    <div id="nuit" aria-hidden="true" hidden></div>
   </div>
 </section>
-<section id="roi">
+
+<section id="roi" aria-labelledby="roi-titre">
   <div class="portrait">
     <img loading="lazy" width="1774" height="887" src="jeu/roi.webp" srcset="jeu/roi-m.webp 800w, jeu/roi.webp 1774w" sizes="(max-width:700px) 100vw, 55vw" alt="Un joueur cache son sourire derrière ses cartes.">
-
-    <h2>Qui a le roi<br><em>de pique&nbsp;?</em></h2>
+    <h2 id="roi-titre">Qui a le roi de&nbsp;pique&#8239;?</h2>
   </div>
-  <div class="collection">
+  <div class="secret">
     <p>À cinq, le preneur appelle un roi. Si tu as ce roi, tu joues avec lui. À toi de garder le secret jusqu’à ce que la carte sorte. <a href="tarot-a-cinq.html">Quel roi appeler&#8239;?</a></p>
-    <div class="cardstage">
-      <button class="step prev" hidden aria-label="Collection précédente"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
-      <button id="king" disabled aria-label="Retourner le roi de pique" aria-describedby="deck">
-        <span><img src="jeu/pochoir-R-S.svg" alt="Roi de pique Pochoir" loading="lazy" width="90" height="130"><img src="jeu/pochoir-dos.svg" alt="" loading="lazy" width="90" height="130"></span>
-      </button>
-      <button class="step next" hidden aria-label="Collection suivante"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    <div id="carte3d">
+      <button type="button" id="roi-carte" disabled aria-label="Regarder la carte" aria-describedby="roi-dit"><span><img src="jeu/cartes/signature-dos.svg" alt="" width="90" height="130" loading="lazy"><img src="jeu/cartes/signature-R-S.svg" alt="Roi de pique" width="90" height="130" loading="lazy"></span></button>
     </div>
-    <p id="deck" aria-live="polite">Pochoir, Roi de pique</p>
-    <button class="line" id="flip" hidden>Retourner la carte</button>
+    <p id="roi-dit" aria-live="polite">Le roi de pique, du jeu Signature.</p>
+    <div class="jeux" role="group" aria-label="Jeu de cartes" hidden>
+      <button type="button" data-jeu="signature" aria-pressed="true"><img src="jeu/cartes/signature-dos.svg" alt="" width="90" height="130" loading="lazy">Signature</button>
+      <button type="button" data-jeu="biface" aria-pressed="false"><img src="jeu/cartes/biface-dos.svg" alt="" width="90" height="130" loading="lazy">Biface</button>
+      <button type="button" data-jeu="pochoir" aria-pressed="false"><img src="jeu/cartes/pochoir-dos.svg" alt="" width="90" height="130" loading="lazy">Pochoir</button>
+    </div>
   </div>
 </section>
-<section id="ecrans" aria-labelledby="gallery-title">
-  <h2 id="gallery-title">Le jeu <em>en images.</em></h2>
-  <div class="strip" role="group" aria-label="Cinq écrans du jeu">
-    <a href="jeu/ecran-1-1320.webp" data-slide="0" data-label="À quatre" data-story="Le 17 d’atout remporte le pli. Les cartes battues s’assombrissent.">
-      <img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/ecran-1-360.webp" srcset="jeu/ecran-1-360.webp 360w, jeu/ecran-1-480.webp 480w, jeu/ecran-1-720.webp 720w, jeu/ecran-1-1320.webp 1320w" sizes="(max-width:700px) 51vw, 24vw" alt="Table à quatre, le 17 d’atout prend le pli">
-    </a>
-    <a href="jeu/ecran-2-1320.webp" data-slide="1" data-label="À cinq" data-story="Une émote «&nbsp;Fou rire&nbsp;» s’invite à la table. Le partenaire reste caché.">
-      <img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/ecran-2-360.webp" srcset="jeu/ecran-2-360.webp 360w, jeu/ecran-2-480.webp 480w, jeu/ecran-2-720.webp 720w, jeu/ecran-2-1320.webp 1320w" sizes="(max-width:700px) 51vw, 24vw" alt="Table à cinq, émote Fou rire, partenaire caché">
-    </a>
-    <a href="jeu/ecran-3-1320.webp" data-slide="2" data-label="Entre amis" data-story="Les cinq places sont prises. Il ne reste plus qu’à lancer la partie.">
-      <img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/ecran-3-360.webp" srcset="jeu/ecran-3-360.webp 360w, jeu/ecran-3-480.webp 480w, jeu/ecran-3-720.webp 720w, jeu/ecran-3-1320.webp 1320w" sizes="(max-width:700px) 51vw, 24vw" alt="Salon Ta table, cinq joueurs réunis">
-    </a>
-    <a href="jeu/ecran-4-1320.webp" data-slide="3" data-label="Le bilan" data-story="40 XP de plus. Margot778 vient de passer au niveau 11.">
-      <img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/ecran-4-360.webp" srcset="jeu/ecran-4-360.webp 360w, jeu/ecran-4-480.webp 480w, jeu/ecran-4-720.webp 720w, jeu/ecran-4-1320.webp 1320w" sizes="(max-width:700px) 51vw, 24vw" alt="Bilan de progression, 40 XP et niveau 11">
-    </a>
-    <a href="jeu/ecran-5-1320.webp" data-slide="4" data-label="Les cartes" data-story="Épuré clair ou sombre, Nocturne et Pochoir. Quatre dessins pour les mêmes 78 cartes.">
-      <img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/ecran-5-360.webp" srcset="jeu/ecran-5-360.webp 360w, jeu/ecran-5-480.webp 480w, jeu/ecran-5-720.webp 720w, jeu/ecran-5-1320.webp 1320w" sizes="(max-width:700px) 51vw, 24vw" alt="Collection des quatre jeux de cartes">
-    </a>
+
+<section id="ecrans" aria-labelledby="ecrans-titre">
+  <h2 id="ecrans-titre">Fais voir ton&nbsp;jeu</h2>
+  <div class="bande" role="group" aria-label="Cinq écrans du jeu">
+    <a href="jeu/jeu-1-1320.webp" data-titre="À cinq" data-mot="Tu n’as plus de cœur, donc tu dois couper le roi de Firmin, qui est peut-être ton partenaire."><img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/jeu-1-360.webp" srcset="jeu/jeu-1-360.webp 360w, jeu/jeu-1-480.webp 480w, jeu/jeu-1-720.webp 720w, jeu/jeu-1-1320.webp 1320w" sizes="(max-width:700px) 56vw, 23vw" alt="Table à cinq. Le roi de cœur vient de tomber, le partenaire est encore caché."></a>
+    <a href="jeu/jeu-2-1320.webp" data-titre="Entre amis" data-mot="Les cinq places sont prises, l’hôte peut lancer la partie."><img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/jeu-2-360.webp" srcset="jeu/jeu-2-360.webp 360w, jeu/jeu-2-480.webp 480w, jeu/jeu-2-720.webp 720w, jeu/jeu-2-1320.webp 1320w" sizes="(max-width:700px) 56vw, 23vw" alt="Ta table, cinq joueurs réunis autour de l’hôte."></a>
+    <a href="jeu/jeu-3-1320.webp" data-titre="Le résultat" data-mot="Romy a pris et a chuté de neuf points. Tu marques 34, comme Basile et Suzon."><img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/jeu-3-360.webp" srcset="jeu/jeu-3-360.webp 360w, jeu/jeu-3-480.webp 480w, jeu/jeu-3-720.webp 720w, jeu/jeu-3-1320.webp 1320w" sizes="(max-width:700px) 56vw, 23vw" alt="Victoire, 34 points. Prise de Romy chutée de 9 points."></a>
+    <a href="jeu/jeu-4-1320.webp" data-titre="Tes cartes" data-mot="C’est ici que tu changes de jeu de cartes, et que tu vois combien de donnes il te reste avant le suivant."><img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/jeu-4-360.webp" srcset="jeu/jeu-4-360.webp 360w, jeu/jeu-4-480.webp 480w, jeu/jeu-4-720.webp 720w, jeu/jeu-4-1320.webp 1320w" sizes="(max-width:700px) 56vw, 23vw" alt="Collection de cartes, le jeu Signature équipé."></a>
+    <a href="jeu/jeu-5-1320.webp" data-titre="Le Grand Chapiteau" data-mot="Cinq scènes à jouer pour apprendre le tarot, même si tu n’as jamais tenu un atout."><img draggable="false" width="1320" height="2868" loading="lazy" decoding="async" src="jeu/jeu-5-360.webp" srcset="jeu/jeu-5-360.webp 360w, jeu/jeu-5-480.webp 480w, jeu/jeu-5-720.webp 720w, jeu/jeu-5-1320.webp 1320w" sizes="(max-width:700px) 56vw, 23vw" alt="Le Grand Chapiteau, un parcours de cinq scènes pour apprendre."></a>
   </div>
-  <div class="editor" hidden>
-    <div class="pages">
-      <button class="step prev" aria-label="Écran précédent"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
-      <span id="rank" aria-hidden="true"></span>
-      <button class="step next" aria-label="Écran suivant"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
-    </div>
-    <div aria-live="polite" aria-atomic="true"><h3></h3><p></p></div>
-    <button class="line" id="expand">Agrandir l’écran <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  <div class="legende" hidden>
+    <div class="pages"><button type="button" class="rond avant" aria-label="Écran précédent"><svg aria-hidden="true"><use href="#fleche"/></svg></button><span id="rang" aria-hidden="true"></span><button type="button" class="rond apres" aria-label="Écran suivant"><svg aria-hidden="true"><use href="#fleche"/></svg></button></div>
+    <div aria-live="polite" aria-atomic="true"><h3></h3><p class="mot"></p></div>
   </div>
 </section>
-<section id="regles">
-  <h2>Avant<br>la donne.</h2>
+
+<section id="regles" aria-labelledby="regles-titre">
+  <h2 id="regles-titre">Des<br>questions&#8239;?</h2>
   <div>
-    <details open><summary>Comment jouer à 3, 4 ou 5&nbsp;?</summary>
-      <dl class="modes">
-        <dt>Solo hors connexion</dt><dd>Joue contre des joueurs virtuels, même sans réseau.</dd>
-        <dt>En ligne</dt><dd>Lance une partie rapide pour rejoindre d’autres joueurs.</dd>
-        <dt>Entre amis</dt><dd>Ouvre une table privée ou rejoins celle de tes amis avec leur code à six chiffres.</dd>
-      </dl>
-      <p>Le compte est facultatif.</p>
-    </details>
-    <details><summary>Je débute. Par où commencer&nbsp;?</summary><p>Le tutoriel te guide pendant ta première donne. Tu peux le reprendre à tout moment. Le jeu suit les points, les bouts et les plis, puis fait les comptes.</p></details>
-    <details><summary>Quelles règles de tarot&nbsp;?</summary><p>Prise, garde, garde sans ou garde contre. Selon le contrat, le preneur utilise ou laisse le chien. À cinq, le détenteur du roi appelé fait équipe avec le preneur. Si le roi est dans le chien, le preneur joue seul. Poignées, chelem, Petit au bout et Excuse font partie du jeu. <a href="regles-du-tarot.html">Suivre une donne, du chien au décompte</a><br><a href="calculateur-score-tarot.html">Calculer le score d’une donne</a></p></details>
-    <details><summary>Les cartes sont-elles distribuées au hasard&nbsp;?</summary><p>Oui. Ton niveau et tes résultats n’entrent pas dans le mélange, et les joueurs virtuels ne voient pas ta main. <a href="distribution-cartes-tarot.html">Comment nous l’avons vérifié</a></p></details>
-    <details><summary>Comment changer de cartes&nbsp;?</summary><p>Dans la collection, choisis Épuré clair ou Épuré sombre. Tu peux débloquer Nocturne et Pochoir en jouant. Les défis quotidiens et hebdomadaires et les statistiques te permettent de suivre ta progression. Les tables privées ne rapportent pas d’expérience.</p></details>
-    <details><summary>À partir de quel âge&nbsp;?</summary><p>Le jeu est réservé aux personnes de 15 ans et plus. On ne mise et on ne gagne pas d’argent. Tu peux signaler un comportement abusif. <a href="support.html">Consulter l’aide</a></p></details>
+    <details open><summary>Je n’ai jamais joué. Je commence par où&#8239;?</summary><p>Par le Grand Chapiteau, dans l’app. De petites scènes à jouer t’apprennent les bouts, les couleurs et l’atout, puis une donne guidée te laisse la main. Tu peux aussi <a href="regles-du-tarot.html">lire les règles</a> d’abord.</p></details>
+    <details><summary>Quelles règles suit le jeu&#8239;?</summary><p>Celles de la Fédération française de tarot, de la prise à la garde contre, avec l’appel au roi à cinq, les poignées, le chelem et le Petit au bout. <a href="calculateur-score-tarot.html">Calculer le score d’une donne</a></p></details>
+    <details><summary>Les cartes sont-elles distribuées au hasard&#8239;?</summary><p>Oui. Ton niveau et tes résultats n’entrent pas dans le mélange, et les joueurs virtuels ne voient pas ta main. <a href="distribution-cartes-tarot.html">Comment nous l’avons vérifié</a></p></details>
+    <details><summary>Il faut un compte&#8239;?</summary><p>Non. Il sert à retrouver ta progression sur un autre appareil.</p></details>
+    <details><summary>À partir de quel âge&#8239;?</summary><p>15 ans. On ne mise pas, on ne gagne pas d’argent, et tu peux signaler un comportement déplacé. <a href="support.html">Consulter l’aide</a></p></details>
   </div>
 </section>
+
+<section id="guides" aria-labelledby="guides-titre">
+  <h2 id="guides-titre">Entre deux&nbsp;donnes</h2>
+  <div><ul>
+    <li><a href="regles-du-tarot.html">Les règles du tarot</a></li>
+    <li><a href="quand-prendre-au-tarot.html">Prendre ou passer</a></li>
+    <li><a href="ecart-tarot.html">Faire son écart</a></li>
+    <li><a href="petit-au-bout-tarot.html">Mener le Petit au bout</a></li>
+    <li><a href="calculateur-score-tarot.html">Calculer le score</a></li>
+  </ul>
+  <a class="lien" href="guides.html">Tous les guides <svg aria-hidden="true"><use href="#fleche"/></svg></a></div>
+</section>
+
 <section id="telecharger">
   <img loading="lazy" width="100" height="100" alt="" src="jeu/icone-200.png">
-  <div><h2>ENTAME Tarot</h2><p>Tarot français sur iPhone et iPad.<br>Sans publicité, sans mise et sans achat intégré.</p></div>
+  <div><h2>ENTAME Tarot</h2><p>Sur iPhone et iPad.</p></div>
   <a class="badge" href="https://apps.apple.com/fr/app/id6837186193" rel="noopener noreferrer"><img src="assets/img/badge-app-store-fr.svg" width="152" height="48" loading="lazy" alt="Télécharger ENTAME Tarot dans l’App Store"></a>
 </section>
 </main>
 <footer>
-  <a class="studio" href="https://r3mberlabs.com/"><img src="jeu/studio.svg" loading="lazy" width="124" height="39" alt=""><span>Découvrir le studio r3mber</span></a>
+  <a class="studio" href="https://r3mberlabs.com/"><img src="jeu/studio.svg" loading="lazy" width="124" height="39" alt="r3mber, le studio"></a>
   <nav aria-label="Informations sur ENTAME Tarot">
     <a href="guides.html">Guides</a>
-    <a href="support.html">Assistance</a>
+    <a href="support.html">Aide</a>
     <a href="conditions.html">Conditions d’utilisation</a>
     <a href="confidentialite.html">Confidentialité</a>
     <a href="mentions-legales.html">Mentions légales</a>
-    <a href="versions/index.html">Versions</a>
-    <a href="#haut">Haut de page</a>
   </nav>
-  <p>ENTAME Tarot, un jeu du studio r3mber. Disponible sur l’App Store.<br>
-  <a href="mailto:contact@r3mberlabs.com">contact@r3mberlabs.com</a><br>
-  <a href="mailto:support@r3mberlabs.com">support@r3mberlabs.com</a></p>
-  <p>Images de campagne et visuels du jeu © ENTAME. Écrans issus de la version de test. Certains éléments sont agrandis sur les affiches.</p>
+  <p>ENTAME Tarot, un jeu du studio r3mber. Disponible sur l’App Store.<br>Une question&#8239;? <a href="mailto:support@r3mberlabs.com">support@r3mberlabs.com</a></p>
 </footer>
-<dialog aria-label="Visuels d’ENTAME Tarot" id="zoom">
+<dialog aria-label="Écrans d’ENTAME Tarot" id="zoom">
   <form method="dialog"><button autofocus>Fermer</button></form>
-  <div><button class="step prev" aria-label="Visuel précédent"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
-  <img id="large" loading="lazy" src="jeu/ecran-1-360.webp" alt="" width="1320" height="2868">
-  <button class="step next" aria-label="Visuel suivant"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+  <div><button class="rond avant" aria-label="Écran précédent"><svg aria-hidden="true"><use href="#fleche"/></svg></button>
+  <img id="grand" src="jeu/jeu-1-360.webp" loading="lazy" alt="" width="1320" height="2868">
+  <button class="rond apres" aria-label="Écran suivant"><svg aria-hidden="true"><use href="#fleche"/></svg></button></div>
   <p aria-live="polite"></p>
-  <button id="poster" class="line">Voir l’affiche</button>
 </dialog>
 </body></html>
