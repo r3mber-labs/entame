@@ -2,7 +2,7 @@
 
 > ENTAME Tarot est un jeu de tarot français pour iPhone et iPad, créé par le studio r3mber. On y joue à 3, 4 ou 5 joueurs, en solo hors connexion, en ligne ou entre amis sur une table privée.
 
-- Modes : solo hors connexion contre des joueurs virtuels, partie rapide en ligne, table privée entre amis rejointe avec un code à six chiffres. Le compte est facultatif.
+- Modes : solo hors connexion, partie rapide en ligne, table privée entre amis rejointe avec un code à six chiffres. Le compte est facultatif.
 - Règles : tarot français, prise, garde, garde sans ou garde contre. À cinq, le preneur appelle un roi. Poignées, chelem, Petit au bout et Excuse font partie du jeu.
 - Prise en main : un tutoriel guide la première donne, le jeu compte les points, les bouts et les plis.
 - Sans publicité ni achat intégré. On ne mise et on ne gagne pas d’argent.
@@ -17,7 +17,7 @@
 
 ## Guides
 
-- [Jouer au tarot entre amis en ligne quand on est deux](https://tarot.r3mberlabs.com/tarot-entre-amis.html): créer une table privée à quatre, la rejoindre avec le code à six chiffres, rôle des deux joueurs virtuels.
+- [Jouer au tarot entre amis en ligne quand on est deux](https://tarot.r3mberlabs.com/tarot-entre-amis.html): créer une table privée à quatre, la rejoindre avec le code à six chiffres, lancer la partie à deux.
 - [Règles du tarot français à 3, 4 et 5 joueurs](https://tarot.r3mberlabs.com/regles-du-tarot.html): les trois bouts, le chien, les contrats, l’obligation de fournir et de monter à l’atout, les formats.
 - [Tarot à cinq : l’appel au roi et le partenaire caché](https://tarot.r3mberlabs.com/tarot-a-cinq.html): choix du roi, première carte, roi au chien, partage du score, jeu avec un mort.
 - [Comment compter les points au tarot ?](https://tarot.r3mberlabs.com/points-tarot.html): valeur des cartes, seuils selon les bouts, calcul de la marque, primes et partage à 3, 4 et 5.
