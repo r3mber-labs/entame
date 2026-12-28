@@ -265,6 +265,8 @@ th { border-bottom-color: var(--text) }
 .link .soon { margin-top: 1.5rem; color: var(--muted); font-weight: 650 }
 .badge { display: inline-block; margin: 1.5rem 0 .75rem; line-height: 0 }
 .badge img { width: auto; height: 48px }
+.badge:not(:has(img)) { display: inline-flex; align-items: center; min-height: 48px; padding: .6em 1.4em; background: var(--blue); color: var(--paper); font-weight: 700; line-height: 1.2; text-decoration: none }
+.badge:not(:has(img)):hover { background: #3512b6 }
 @media print {
   :root { --page: white; --text: black; --muted: black; --link: black; --rule: #888 }
   body { display: block; font-size: 11pt; line-height: 1.4 }

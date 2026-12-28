@@ -81,7 +81,7 @@ header nav a:hover{text-decoration:underline}
 #lampe .dit button,#lampe .dit a{pointer-events:auto}
 #consigne{margin-top:1.3em;min-height:5.9em;max-width:31ch}
 #compte{display:flex;gap:.5em;font:400 1.25em/1 Archivo,Arial,sans-serif}
-#compte span{display:grid;place-items:center;width:2.5em;height:2.2em;border:2px solid #fff4e24d;color:#fff4e266;transition:background .25s,color .25s,border-color .25s}
+#compte span{display:grid;place-items:center;width:2.5em;height:2.2em;border:2px solid #fff4e266;color:#fff4e280;transition:background .25s,color .25s,border-color .25s}
 #compte .ok{background:#e9dcf4;border-color:#e9dcf4;color:#2c1233}
 #rebattre{margin-top:1.4em}
 #rebattre[hidden]{display:inline-block!important;visibility:hidden}   
