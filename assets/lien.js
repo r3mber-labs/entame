@@ -27,6 +27,7 @@
       (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(r.code):Promise.reject()).then(function(){dire('ok');},function(){dire('non');});
     });
     addEventListener('hashchange',rendu); rendu();
+    if(r&&$('magasin')&&/iPhone|iPad|iPod/.test(navigator.userAgent+(navigator.maxTouchPoints>1?navigator.platform.replace('MacIntel','iPad'):''))&&history.state!=='vu'){history.replaceState('vu',''); location.href=$('magasin').href;}
   }
   var api={table:table,ami:ami,defi:defi,init:init};
   if(typeof document!=='undefined'&&document.currentScript&&document.currentScript.dataset.page)init(document.currentScript.dataset.page);
